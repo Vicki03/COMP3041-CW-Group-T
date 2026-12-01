@@ -399,4 +399,52 @@ Clause 1.02 requires engineers to balance the interests of employers and users w
 
 **Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
 
+### 3.4 Issue 4: Transparency Gap
 
+**Claim:** Pandai's App Store label declares that a child's name, email, physical 
+address and identifiers may be used to track them across other companies' apps. 
+Yet its Google Play label reports no data sharing, and its privacy policy never 
+mentions tracking. Pandai therefore partly meets Clauses 1.06 and 6.07 of the 
+SE Code (ACM/IEEE-CS, 1999).
+
+**Evidence:** Table 2 compares what each source tells parents (Figures 3.4a, 3.4b; 
+Pandai Education Sdn Bhd, 2020).
+
+*Table 2. Pandai's data disclosures across its three public sources.*
+
+| Practice | Google Play label | App Store label | Privacy policy |
+|---|---|---|---|
+| Sharing with third parties | None shared | Not stated | Providers receive data for personalisation and behavioural analysis; none named |
+| Tracking across other apps | Not declared | Name, email, physical address, user ID, device ID | Not mentioned |
+| Advertising or marketing | Not declared | Email | Not stated |
+| App activity (how the app is used) | Not declared | Not declared | Collected |
+| Last updated | | | October 2020 |
+
+<p align="left">
+  <img src="evidence/3-4a-playstore-label.png" alt="Google Play Data safety" width="300">
+  <img src="evidence/3-4b-appstore-label.png" alt="App Store privacy label" width="300">
+</p>
+
+*Figure 3.4a (left). Google Play Data safety section. Figure 3.4b (right). App 
+Store label, "Data Used to Track You".*
+
+**Reasoning:** Clause 1.06 requires engineers to be fair and avoid deception in 
+public statements about software. A parent on Android is told no data is shared, 
+a parent on iOS is told their child may be tracked, and the policy Pandai wrote 
+itself mentions neither. Each source may be defensible alone, but together they 
+do not give parents a fair picture, so we judge Clause 1.06 partly met. Clause 
+6.07 requires accuracy about software's characteristics. Neither label reports 
+the app activity data the policy says is collected, so both understate Pandai's 
+data practices, and we judge Clause 6.07 partly met. Large-scale studies show such 
+mismatches are common (Khandelwal et al., 2024; Khatun et al., 2026), but they 
+matter more in a children's app, where a parent must interpret the label on 
+behalf of a child (Livingstone et al., 2019).
+
+**Counterpoint:** Pandai could argue that each label follows its own store's 
+rules. Google does not count data passed to service providers as "sharing" 
+(Google, n.d.), and Apple defines tracking as linking app data with other 
+companies' data for advertising (Apple, n.d.). On this view the differences come 
+from platform definitions rather than dishonesty, which is why we do not claim 
+deception. However, parents use labels, not platform definitions, to decide 
+whether to trust an app. Following each store's rules separately does not meet 
+the engineer's duty to give users a fair overall picture.
