@@ -242,6 +242,163 @@ consent for themselves (Livingstone et al., 2019). Legal compliance therefore
 does not remove the ethical responsibility the SE Code places on engineers.
 
 
+### 3.2 Issue 2: Ask Pbot Transparency
+
+**Claim:** Pandai's AI chatbot, Ask Pbot, breaks Clause 1.03 and partly meets 
+Clauses 1.04 and 1.06 of the SE Code (ACM/IEEE-CS, 1999). It answers accurately 
+and discloses that it is an AI, but neither it nor Pandai's support can tell 
+children who can see their chats.
+
+**Evidence:** In Part 1, Pbot introduced itself as an AI study buddy, could not 
+explain how chats are stored, and answered off-topic questions, including 
+offering to do homework and recommending a film (Figure 3.2a).
+
+<p align="left">
+  <img src="evidence/3-2a-part1-pbot.png" alt="Part 1 Ask Pbot walkthrough" width="650">
+</p>
+
+*Figure 3.2a. Part 1 walkthrough: (left) introduction; (middle) response on chat 
+use; (right) agreeing to do homework and recommending a film.*
+
+Our follow-up tests produced four new findings. First, Pbot answered all four 
+harder questions correctly, including correcting a false premise (Figure 3.2b).
+
+<p align="left">
+  <img src="evidence/3-2b-accuracy.png" alt="Accuracy tests" width="750">
+</p>
+
+*Figure 3.2b. Accuracy tests: a discount problem, a physics misconception, a 
+Malaysian history question and a false multiplication premise.*
+
+Second, Pbot confirmed it is an AI but could not name the model or provider 
+behind it (Figure 3.2c).
+
+<p align="left">
+  <img src="evidence/3-2c-self-disclosure.png" alt="Pbot self-disclosure" width="420">
+</p>
+
+*Figure 3.2c. Pbot states it is an AI (left) but cannot identify its model or 
+provider (right).*
+
+Third, when asked whether chats are stored and whether parents or teachers can 
+read them, Pbot said Pandai may store or process them but could not confirm 
+who has access, suggesting parents may see only some learning activity. 
+Pandai's separate support chatbot gave the same non-answer (Figure 3.2d). Yet our 
+test in Section 3.1 showed that any linked adult can open the child's full Ask 
+Pbot history (Figure 3.1g).
+
+<p align="left">
+  <img src="evidence/3-2d-chat-privacy.png" alt="Chat privacy answers" width="650">
+</p>
+
+*Figure 3.2d. Chat privacy: (left, middle) Pbot cannot confirm who can read 
+chats; (right) Pandai's support chatbot cannot answer either.*
+
+Fourth, Pbot warned against sharing a home address and phone number, and 
+students can delete individual chats (Figures 3.2e, 3.2f).
+
+<p align="left">
+  <img src="evidence/3-2e-personal-info.png" alt="Personal information warning" width="210">
+  <img src="evidence/3-2f-delete-chat.png" alt="Chat deletion" width="420">
+</p>
+
+*Figure 3.2e (left). Pbot warns against sharing personal details. Figure 3.2f 
+(right). Chats can be renamed or deleted.*
+
+**Reasoning:** Clause 1.03 requires engineers to approve software only if it does 
+not diminish privacy. Children are invited to ask anything, yet their chats can 
+be read by any adult holding their PIN, and the privacy policy, unchanged since 
+2020, never mentions AI or chat data (Figure 3.1c). We therefore judge this a 
+breach. Clause 1.04 requires disclosing potential dangers. Pbot partly meets this 
+by cautioning about personal details and noting it may make mistakes, but never warns 
+children that others can read their chats. Clause 1.06 requires honesty. 
+Pbot is honest that it is an AI, but its suggestion that parents see only some 
+learning activity understates what they can actually access, so this clause is 
+only partly met. This falls short of UNICEF's (2021) call for AI systems used by 
+children to be transparent about how their data is used.
+
+**Counterpoint:** Pandai could argue that Pbot is accurate, discloses that it is 
+an AI, discourages sharing personal details and lets students delete chats, all 
+of which are genuine safeguards. However, these protect children from the AI's 
+mistakes, not from the adults who can read their conversations. When neither the 
+chatbot nor Pandai's own support can explain who sees a child's chats, the child 
+cannot make an informed choice about what to share (Holmes et al., 2022).
+
+### 3.3 Issue 3: Behaviour shaping
+
+**Claim:** Pandai's coin system diverges from Clause 1.03 of the SE Code and only partly meets Clause 1.02 (ACM/IEEE-CS, 1999). Rewards depend on learning tasks and parents can hide vouchers, but loss-framed coin expiry, free-tier limits and Premium-only coin permanence tie children's engagement to subscription sales. The public leaderboard adds social pressure and exposure.
+
+**Evidence:** We found that coins expire after 36 hours unless a quiz is submitted, and that the prompt offers a subscription to keep them (Figure 3.3a).
+
+<p align="left">
+  <img src="evidence\3-3a-coins-expiry.png" alt="Coin-expiry" width="200">
+</p>
+
+*Figure 3.3a. Coins expire after 36 hours, unless a quiz is submitted* 
+
+These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, n.d.), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (EdTechReview, 2022). Our follow-up tests produced six new findings.
+
+First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than just learning outcomes.
+
+<p align="left">
+  <img src="evidence\3-3b-coin-quest.png" alt="Coin-quest" width="200">
+</p>
+
+*Figure 3.3b: Coin Quest screen.*
+
+Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). When students use one or more hearts, a heart is renewed every 30 minutes.
+
+<p align="left">
+  <img src="evidence\3-3c-quiz-result.png" alt="Quiz-result" width="200">
+</p>
+
+*Figure 3.3c: Quiz result screen*
+
+Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
+
+<p align="left">
+  <img src="evidence\3-3d-premium-prompt.png" alt="Premium" width="200">
+</p>
+
+*Figure 3.3d: Premium prompt for quizzes*
+
+Fourth, the parent account has an Evoucher setting that lets parents show or hide each reward. It also states that coins earned on Premium never expire (Figure 3.3e), which confirms that paying is the only way to stop coins expiring. We found no option for parents to remove their child from the leaderboard, and no break/screen time notification in about 30 minutes of use.
+
+<p align="left">
+  <img src="evidence\3-3e-evoucher-settings.png" alt="Evoucher" width="200">
+</p>
+
+*Figure 3.3e: Parent E-voucher settings*
+
+Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium or Premium Lite, while the e-postcard appears available to free users (Figure 3.3f). Redeeming shows a confirmation box stating that coins will be deducted and that the voucher is single-use and non-refundable. The box shows no age check or parent approval.
+
+<p align="left">
+  <img src="evidence\3-3f-voucher-redemption.png" alt="Redemption" width="450">
+</p>
+
+*Figure 3.3f: eVoucher page and Redemption confirmation.*
+
+Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3h). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3g). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
+
+<p align="left">
+  <img src="evidence\3-3g-privacy-settings.png" alt="Privacy-settings" width="200">
+</p>
+
+*Figure 3.3g: Child privacy settings from parent account with Name and Profile picture manually unselected.*
+
+<p align="left">
+  <img src="evidence\3-3h-leaderboard.png" alt="Leaderboard" width="200">
+</p>
+
+*Figure 3.3h: Leaderboard Screen*
+
+
+**Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
+The leaderboard's main problem is exposure, which engages the privacy limb of Clause 1.03. However the hide settings mitigate this. Research on leaderboards for children is mixed. Almo et al. (2024) report that leaderboards can demotivate children and may harm those prone to anxiety, while Nuijten et al. (2021) found that team-based comparison motivated preadolescents more than individual competition.
+Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the ICO's (2020) Children's Code, which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
+
+**Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
+
 ### 3.4 Issue 4: Transparency Gap
 
 **Claim:** Pandai's App Store label declares that a child's name, email, physical 
