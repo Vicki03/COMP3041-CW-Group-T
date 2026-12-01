@@ -272,7 +272,7 @@ Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next t
 
 *Figure 3.3c: Quiz result screen*
 
-Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month, as well as yearly subscription at RM1195 and yearly Premium Lite for RM360.  (Pandai Support, n.d.).
+Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
 
 <p align="left">
   <img src="evidence\3-3d-premium-prompt.png" alt="Premium" width="200">
