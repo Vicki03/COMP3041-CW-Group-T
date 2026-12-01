@@ -256,7 +256,7 @@ does not remove the ethical responsibility the SE Code places on engineers.
 
 These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, n.d.), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (EdTechReview, 2022). Our follow-up tests produced six new findings.
 
-First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than learning outcomes.
+First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than just learning outcomes.
 
 <p align="left">
   <img src="evidence\3-3b-coin-quest.png" alt="Coin-quest" width="200">
@@ -264,7 +264,7 @@ First, coins are also earned through recurring Coin Quest tasks, such as bookmar
 
 *Figure 3.3b: Coin Quest screen.*
 
-Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). One heart is renewed every 30 minutes.
+Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). When students use one or more hearts, a heart is renewed every 30 minutes.
 
 <p align="left">
   <img src="evidence\3-3c-quiz-result.png" alt="Quiz-result" width="200">
@@ -310,12 +310,11 @@ Sixth, Pandai ranks children on a monthly leaderboard with school, state and nat
 
 *Figure 3.3h: Leaderboard Screen*
 
-In fairness, rewards are earned only through learning tasks, parents can hide vouchers, and name and photo can be hidden.
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
 The leaderboard's main problem is exposure, which engages the privacy limb of Clause 1.03. However the hide settings mitigate this. Research on leaderboards for children is mixed. Almo et al. (2024) report that leaderboards can demotivate children and may harm those prone to anxiety, while Nuijten et al. (2021) found that team-based comparison motivated preadolescents more than individual competition.
 Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the ICO's (2020) Children's Code, which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
 
-**Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their name and photo. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are 7 to 12 years old and less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort, and their sample was 10-13 year olds in a health app, so it may not transfer directly to Pandai's learners. The Code does not say how to weigh a modest learning benefit against pressure on young children, which is why Section 4 turns to ethical theory.
+**Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
 
 
