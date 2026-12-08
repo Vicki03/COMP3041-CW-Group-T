@@ -448,3 +448,44 @@ from platform definitions rather than dishonesty, which is why we do not claim
 deception. However, parents use labels, not platform definitions, to decide 
 whether to trust an app. Following each store's rules separately does not meet 
 the engineer's duty to give users a fair overall picture.
+
+
+## 5. Critical Reflection
+### 5.1 What the Code Covers
+Following the SE Code, Pandai breaches Clauses 1.03 and 3.12 on children's consent 
+and account access (Section 3.1). However, its in-app deletion works, Ask Pbot answered 
+all four accuracy tests correctly and says it is an AI (Section 3.2), and its 
+labels are accurate in some respects (Section 3.4). Our verdicts were therefore sharpest 
+where we had direct behavioural evidence and cautious where disclosures depended 
+on platform rules.
+### 5.2 Where the Code Falls Short
+Three limits stood out. First, Clause 1.03 asks for a well-founded belief that software 
+does not diminish privacy or quality of life, which puts the burden on whoever approves
+it. As outsiders we could not show that Pandai's reward mechanics harm children, only that 
+they give reason to doubt that belief (Section 3.3). Second, the Code addresses the individual 
+engineer, but many decisions in our evidence, such as tying coin permanence to Premium or 
+the wording of the policy, are business decisions. We could not see whether anyone at Pandai 
+reported concerns under Clause 2.07, so we could not judge it. Third, the Code does not say 
+whose interests prevail when protection and privacy conflict for a child. Parental access 
+to chats may protect a child, but it also removes the child's privacy, and Clauses 1.03 and 3.12 
+give no way to weigh the two (Sections 3.1 and 3.2).
+### 5.3 What the Theories Add
+Applying both theories in Section 4 gave a clearer verdict on Issue 3. Both rejected coin expiry 
+linked to paid plans while accepting task-based rewards, but they diverged on the leaderboard 
+and gaming vouchers, which utilitarianism could retain if motivation gains outweigh harms whereas 
+Kantian deontology requires opt-in consent and questions game-credit incentives. Deontology 
+moved our attention from outcomes to the child's point of view. The design uses a child's fear of 
+losing coins to drive subscriptions treats the child as a means to an end.Utilitarianism made us 
+take the benefits seriously, including the free tier and educational value, but it also showed 
+how little we can measure, since research on rewards and leaderboards for children is mixed 
+(Almo et al., 2024; Nuijten et al., 2021). The Code and deontology tended to agree on what must be 
+protected, while utilitarianism made protection depend on outcomes we could not observe.
+### 5.4 Professional Responsibility and Limits
+Using the code and ethical theories presented, the approaches changed what we think an engineer owes. Checking a clause is not 
+enough when the Code is silent or the decision lies elsewhere, and legal compliance such as 
+Pandai's reference to the Personal Data Protection Act 2010, is not the end of the question 
+(Section 3.1). Engineers who build countdowns, PIN linking and a chatbot for children should 
+ask whom each feature affects, raise concerns and document them. Our findings also have limits. 
+We as outsiders tested with our own accounts, captured the labels and policy at one point in time, 
+and could not see Pandai's internal decisions or data flows. They show what an end user observes 
+instead of the company's original intent.
