@@ -237,11 +237,11 @@ Fourth, Pbot warned against sharing a home address and phone number, and student
 
 **Counterpoint:** Pandai could argue that Pbot is accurate, discloses that it is an AI, discourages sharing personal details and lets students delete chats. These are genuine safeguards, but they protect children from the AI's mistakes, not from the adults who can read their conversations. When neither Pbot nor Pandai's support can explain who sees a chat, the child cannot make an informed choice about what to share (Holmes et al., 2022).
 
-### 3.3 Issue 3: Behaviour shaping
+### 3.3 Issue 3: Behaviour Shaping
 
-**Claim:** Pandai's coin system diverges from Clause 1.03 of the SE Code and only partly meets Clause 1.02 (ACM/IEEE-CS, 1999). Rewards depend on learning tasks and parents can hide vouchers, but loss-framed coin expiry, free-tier limits and Premium-only coin permanence tie children's engagement to subscription sales. The public leaderboard adds social pressure and exposure.
+**Claim:** Pandai's coin system partly meets Clauses 1.02 and 1.03 of the SE Code (ACM/IEEE-CS, 1999). Rewards depend on learning tasks, but loss-framed coin expiry, free-tier limits and paid-plan coin permanence tie engagement to subscription sales, and the public leaderboard adds exposure.
 
-**Evidence:** We found that coins expire after 36 hours unless a quiz is submitted, and that the prompt offers a subscription to keep them (Figure 3.3a).
+**Evidence:** Coins expire after 36 hours unless a quiz is submitted, and the prompt offers a subscription to keep them (Figure 3.3a). Pandai's CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022).
 
 <p align="left">
   <img src="evidence/3-3a-coins-expiry.png" alt="Coin-expiry" width="200">
@@ -249,9 +249,7 @@ Fourth, Pbot warned against sharing a home address and phone number, and student
 
 *Figure 3.3a. Coins expire after 36 hours unless a quiz is submitted.*
 
-These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, 2024), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (Pathak, 2022). Our follow-up tests produced six new findings.
-
-First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than just learning outcomes.
+Our follow-up tests produced six new findings. First, daily Coin Quest tasks, such as bookmarking 16 questions for six coins, reward activity rather than learning (Figure 3.3b).
 
 <p align="left">
   <img src="evidence/3-3b-coin-quest.png" alt="Coin-quest" width="200">
@@ -259,7 +257,7 @@ First, coins are also earned through recurring Coin Quest tasks, such as bookmar
 
 *Figure 3.3b. Coin Quest screen.*
 
-Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). When students use one or more hearts, a heart is renewed every 30 minutes.
+Second, moving to the next topic costs a coin unless 12 stars are earned, and "Practice New Set" is tagged Premium (Figure 3.3c).
 
 <p align="left">
   <img src="evidence/3-3c-quiz-result.png" alt="Quiz-result" width="200">
@@ -267,7 +265,7 @@ Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next t
 
 *Figure 3.3c. Quiz result screen.*
 
-Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
+Third, free users get only four quizzes per topic, while Premium (RM96 a month; Premium Lite RM30) is advertised with unlimited coins (Figure 3.3d; Pandai Support, n.d.).
 
 <p align="left">
   <img src="evidence/3-3d-premium-prompt.png" alt="Premium" width="200">
@@ -275,7 +273,7 @@ Third, free users hit a paywall. The app tells them they are out of quizzes and 
 
 *Figure 3.3d. Premium prompt for quizzes.*
 
-Fourth, the parent account has an Evoucher setting that lets parents show or hide each reward. It also states that coins earned on Premium never expire (Figure 3.3e), which confirms that paying is the only way to stop coins expiring. We found no option for parents to remove their child from the leaderboard, and no break/screen time notification in about 30 minutes of use.
+Fourth, parents can hide each eVoucher, but coins earned on Premium never expire, so only paying stops expiry (Figure 3.3e). We found no way to remove a child from the leaderboard and no break reminder in about 30 minutes of use.
 
 <p align="left">
   <img src="evidence/3-3e-evoucher-settings.png" alt="Evoucher" width="200">
@@ -283,7 +281,7 @@ Fourth, the parent account has an Evoucher setting that lets parents show or hid
 
 *Figure 3.3e. Parent eVoucher settings.*
 
-Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium or Premium Lite, while the e-postcard appears available to free users (Figure 3.3f). Redeeming shows a confirmation box stating that coins will be deducted and that the voucher is single-use and non-refundable. The box shows no age check or parent approval.
+Fifth, gaming credit vouchers are tagged Premium or Premium Lite, and redemption shows no age check or parent approval (Figure 3.3f).
 
 <p align="left">
   <img src="evidence/3-3f-voucher-redemption.png" alt="Redemption" width="450">
@@ -291,7 +289,7 @@ Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium 
 
 *Figure 3.3f. eVoucher page and redemption confirmation.*
 
-Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3g). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3h). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
+Sixth, the monthly leaderboard shows children's names, photos and scores (Figure 3.3g). Privacy settings can hide them, but by default they are displayed (Figure 3.3h).
 
 <p align="left">
   <img src="evidence/3-3g-leaderboard.png" alt="Leaderboard" width="200">
@@ -305,12 +303,13 @@ Sixth, Pandai ranks children on a monthly leaderboard with school, state and nat
 
 *Figure 3.3h. Child privacy settings from the parent account, with Name and Profile picture manually unselected.*
 
+Pandai gives little public justification. In the pages we reviewed, coin expiry and vouchers are not explained. Its blog says leaderboards "keep learning engaging rather than a chore" and that "parental controls help keep screen time in check" (Pandai Education Sdn Bhd, 2026), without saying what those controls are.
 
-**Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
-The leaderboard's main problem is exposure, which engages the privacy limb of Clause 1.03. However the hide settings mitigate this. Research on leaderboards for children is mixed. Almo et al. (2024) report that leaderboards can demotivate children and may harm those prone to anxiety, while Nuijten et al. (2021) found that team-based comparison motivated preadolescents more than individual competition.
-Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the Children's Code of the Information Commissioner's Office [ICO] (2020), which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
+**Reasoning:** Clause 1.03 requires a well-founded belief that software does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps, and its only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily tasks and the quiz cap add reasons to return and to pay, matching the CEO's usage target. Gamification is ethical only when it respects autonomy (Kim & Werbach, 2016), yet children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022). The leaderboard engages the privacy limb of Clause 1.03, although the hide settings mitigate it, and the evidence on leaderboards for children is mixed (Almo et al., 2024; Nuijten et al., 2021). Pandai therefore partly meets Clause 1.03.
 
-**Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
+Clause 1.02 requires engineers to balance employers' and users' interests with the public good. Pandai partly meets this through task-based rewards and the parent voucher setting, but loss framing and the usage target tilt the balance towards commercial interests. This falls short of the Children's Code of the Information Commissioner's Office [ICO] (2020), which expects services to act in children's best interests.
+
+**Counterpoint:** Pandai could argue that a free tier needs revenue, that expiring coins encourage regular practice, and that parents and students can hide rewards and details. These are genuine safeguards, and our evidence does not show harm. However, regular practice does not require loss framing, and the pressure falls on children least able to resist it.
 
 ### 3.4 Issue 4: Transparency Gap
 
@@ -622,6 +621,8 @@ Pandai Education Sdn Bhd. (n.d.-b). *Pandai Premium*. Retrieved November 20, 202
 Pandai Education Sdn Bhd. (2020). *Privacy policy*. Retrieved November 20, 2026, from https://pandai.org/en/privacy-policy
 
 Pandai Education Sdn Bhd. (2023). *Terms of service* (Effective 1 August 2023). Retrieved December 9, 2026, from https://pandai.org/en/terms-of-service
+
+Pandai Education Sdn Bhd. (2026, October 21). *Haze school closures in Malaysia: API levels, PdPR and what parents can do*. Pandai Blog. Retrieved December 9, 2026, from https://blog.pandai.org/haze-school-closure-malaysia/
 
 Pandai Support. (n.d.). *How much does Pandai Premium subscription cost?* Retrieved December 9, 2026, from https://support.pandai.org/article/how-much-does-pandai-premium-subscription-cost
 
