@@ -380,19 +380,19 @@ Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium 
 
 *Figure 3.3f: eVoucher page and Redemption confirmation.*
 
-Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3h). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3g). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
+Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3g). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3h). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
 
 <p align="left">
-  <img src="evidence/3-3g-privacy-settings.png" alt="Privacy-settings" width="200">
+  <img src="evidence/3-3g-leaderboard.png" alt="Leaderboard" width="200">
 </p>
 
-*Figure 3.3g: Child privacy settings from parent account with Name and Profile picture manually unselected.*
+*Figure 3.3g: Leaderboard Screen*
 
 <p align="left">
-  <img src="evidence/3-3h-leaderboard.png" alt="Leaderboard" width="200">
+  <img src="evidence/3-3h-privacy-settings.png" alt="Privacy-settings" width="200">
 </p>
 
-*Figure 3.3h: Leaderboard Screen*
+*Figure 3.3h: Child privacy settings from parent account with Name and Profile picture manually unselected.*
 
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
@@ -464,7 +464,7 @@ Pandai's rewards are earned through learning tasks, but coins expire after 36
 hours unless a quiz is submitted, and only a paid plan stops them expiring 
 (Figures 3.3a, 3.3e). Daily Coin Quest tasks, a four-quiz cap for free users and 
 a public leaderboard add further reasons to return and to pay (Figures 3.3b, 
-3.3d, 3.3h). The dilemma for Pandai's developers is: should they keep 
+3.3d, 3.3g). The dilemma for Pandai's developers is: should they keep 
 loss-framed, subscription-linked rewards that may increase children's practice, 
 when these rewards also serve the company's aim of raising daily use 
 (EdTechReview, 2022)?
@@ -479,7 +479,7 @@ encourage regular practice, and daily tasks give children a routine.
 Subscription revenue keeps a free tier available to families who cannot pay, 
 which matters when around a quarter of users live in rural areas (MIT Solve, 
 n.d.). Parents can hide vouchers and children's profile details can be hidden 
-(Figures 3.3e, 3.3g), which reduces some harms.
+(Figures 3.3e, 3.3h), which reduces some harms.
 
 **Harms:** Expiry frames coins as something the child will lose, and the only 
 permanent fix is to pay (Figures 3.3a, 3.3e). Free users run out of quizzes 
