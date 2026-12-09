@@ -15,13 +15,13 @@
 
 ## 1. Introduction
 
-Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that offers curriculum-aligned quizzes, live tuition, an AI study assistant (Ask Pbot) and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, n.d.-a). Founded in January 2020, it grew rapidly during pandemic school closures (Pathak, 2022). It follows a freemium model: a basic version is free, while full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
+Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that offers curriculum-aligned quizzes, live tuition, an AI study assistant (Ask Pbot) and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, n.d.-a). It follows a freemium model: a basic version is free, while full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
 
 Its audience is overwhelmingly young. Three-quarters of its users are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users, with dashboards for monitoring students and setting work.
 
-Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025). It is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). And it has a commercial interest in engagement: its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022). Given its large child user base and its interest in their time, Pandai deserves a careful ethical review.
+Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025). It is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). And its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022), so it has a commercial interest in children's time. This warrants a careful ethical review.
 
-In Part 1, we identified four issues: children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, evaluates each issue against the Software Engineering Code of Ethics (ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
+In Part 1, we identified four issues: children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, judges each issue against the Software Engineering Code of Ethics (SE Code; ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
 
 ### 1.1 Response to Part 1 Feedback
 
@@ -44,29 +44,27 @@ group, we set out the features that affect them, how, and the evidence.
 
 ### 2.1 Direct Stakeholders
 
-Direct stakeholders use Pandai or make decisions about it.
-
 **Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users. They register with only a name, username and password, then are asked for a home address in exchange for gifts, which can be skipped (Figure 3.1a). Ask Pbot could not explain how their chats are stored (Figure 3.2d). Coins expire within 36 hours unless a quiz is submitted (Figure 3.3a), leaderboards display names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk shifting motivation from learning towards compulsive engagement (Radesky et al., 2022).
 
 **Registered parents (Issues 1, 3 and 4).** Parents link to a child with only a six-digit PIN and can switch into the child's account without the child being notified (Figures 3.1b, 3.1d). The coin-expiry prompt steers them towards Premium (Figure 3.3a). Contradictory store labels (Figures 3.4a, 3.4b) prevent an informed choice about their child's data (Arkalakis et al., 2024).
 
-**Teachers who use Pandai (Issues 1 and 2).** Teachers have dashboards for monitoring students and setting work, and the student's "Share My Progress" notice says teachers can view progress (Figure 3.1d). We did not test teacher accounts, so we do not know what they can see of a child's chats or data.
+**Teachers who use Pandai (Issues 1 and 2).** Teachers have dashboards for monitoring students and setting work, and the student's "Share My Progress" notice says they can view progress (Figure 3.1d). We did not test teacher accounts, so we cannot say what they see of a child's chats or data.
 
-**Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company benefits commercially from easy sign-up and engagement-driven retention. Developers build the countdowns, locked chapters and AI features, yet decisions such as tying coin retention to subscriptions rest with management. This places developers under the Code's duties to protect privacy and avoid deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
+**Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company benefits from easy sign-up and engagement-driven retention. Developers build the countdowns, locked chapters and AI features, yet decisions such as tying coin retention to subscriptions rest with management. This places developers under the Code's duties to protect privacy and avoid deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
 
-**Business partners (Issues 2–4).** The Ministry of Education has worked with Pandai to bring its AI tools into schools (500 Global, 2025), lending it credibility and sharing responsibility for its data practices. Reward partners reach young users through gaming vouchers (Figure 3.3f). The privacy policy permits sharing data with unnamed third parties for "personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020).
+**Business partners (Issues 2–4).** The Ministry of Education has worked with Pandai to bring its AI tools into schools (500 Global, 2025). Reward partners reach young users through gaming vouchers (Figure 3.3f). The privacy policy permits sharing data with unnamed third parties for "personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020).
 
 ### 2.2 Indirect Stakeholders
 
 Indirect stakeholders never use Pandai themselves but are still affected by how it is designed.
 
-**Legal guardians who have not registered (Issue 1).** The privacy policy deems personal data about minors to be given "with the consent of the minor's legal guardian" (Pandai Education Sdn Bhd, 2020; Figure 3.1c). A guardian who has never heard of Pandai therefore has consent recorded on their behalf, and household data may be collected without their knowledge (Figure 3.1a). Any adult with the child's PIN can link and switch into the account (Figures 3.1b, 3.1f). Deletion is possible only inside the app (Figure 3.1h), which an unregistered guardian may not know exists.
+**Legal guardians who have not registered (Issue 1).** The privacy policy deems personal data about minors to be given "with the consent of the minor's legal guardian" (Pandai Education Sdn Bhd, 2020; Figure 3.1c). A guardian who has never heard of Pandai therefore has consent recorded on their behalf, and household data may be collected without their knowledge (Figure 3.1a). Any adult with the child's PIN can link and switch into the account (Figures 3.1b, 3.1f). Deletion is possible only inside the app (Figure 3.1h), which such a guardian may not know exists.
 
-**Schools and non-using teachers (Issues 2 and 4).** As Pandai's work with the Ministry brings it into classrooms (500 Global, 2025), schools may be expected to recommend it. Yet Ask Pbot could not explain how chats are stored (Figure 3.2d), and the privacy policy, unchanged since 2020, never mentions AI (Figure 3.1c). Schools may therefore be encouraging a tool whose data handling they cannot explain to parents.
+**Schools and non-using teachers (Issues 2 and 4).** As Pandai's work with the Ministry brings it into classrooms (500 Global, 2025), schools may be expected to recommend it. Yet Ask Pbot could not explain how chats are stored (Figure 3.2d), and the policy, unchanged since 2020, never mentions AI (Figure 3.1c). Schools may be encouraging a tool whose data handling they cannot explain to parents.
 
-**Google and Apple (Issue 4).** The two app stores publish the labels parents rely on, and for Pandai the labels contradict each other (Figures 3.4a, 3.4b). Their own definitions explain part of the difference (Apple, n.d.; Google, n.d.), but both platforms host a children's app whose disclosures do not agree.
+**Google and Apple (Issue 4).** The app stores publish the labels parents rely on, and for Pandai they contradict each other (Figures 3.4a, 3.4b). Their definitions explain part of the difference (Apple, n.d.; Google, n.d.), but both host a children's app whose disclosures do not agree.
 
-**Malaysian regulators (Issue 1).** Pandai's policy says it protects privacy in accordance with Malaysia's Personal Data Protection Act 2010 (Pandai Education Sdn Bhd, 2020), so regulators have a stake in whether that holds for children's data. We did not assess legal compliance.
+**Malaysian regulators (Issue 1).** Pandai's policy says it protects privacy in accordance with Malaysia's Personal Data Protection Act 2010 (Pandai Education Sdn Bhd, 2020), so regulators have a stake in whether this holds for children's data. We did not assess compliance.
 
 ## 3. SE Code Analysis
 
