@@ -128,8 +128,7 @@ no parent step (Figure 3.1a).
   <img src="evidence/3-1a-signup.png" alt="Student sign-up screens" width="750">
 </p>
 
-*Figure 3.1a. Student sign-up: (left) consent implied by registering; (middle) 
-enforced age range of 6–18; (right) home address request with a Skip option.*
+*Figure 3.1a. Student sign-up screens, showing consent implied by registering (left), the enforced age range of 6–18 (middle) and a home address request with a Skip option (right).*
 
 Parent linking is optional and requires only the child's six-digit PIN, after 
 which the parent can switch into the child's account (Figure 3.1b).
@@ -138,9 +137,7 @@ which the parent can switch into the child's account (Figure 3.1b).
   <img src="evidence/3-1b-parent-link.png" alt="Parent linking by PIN" width="750">
 </p>
 
-*Figure 3.1b. Parent account: (left) a child is added using only a six-digit PIN; 
-(middle) confirmation of the link; (right) dashboard with "Switch as" access to 
-the child's account.*
+*Figure 3.1b. Parent account screens, showing a child added using only a six-digit PIN (left), confirmation of the link (middle) and a dashboard with "Switch as" access to the child's account (right).*
 
 The privacy policy deems any data relating to minors to be given "with the consent 
 of the minor's legal guardian", treating the child's registration as that consent. 
@@ -164,9 +161,7 @@ terms that parents and teachers can view their progress (Figure 3.1d).
   <img src="evidence/3-1d-student-share-pin.png" alt="Student share progress screen" width="230">
 </p>
 
-*Figure 3.1d. Link test: (left) parent enters the child's PIN; (middle) the 
-student's notifications remain empty after linking; (right) the student's only 
-information about access is a generic "Share My Progress" notice.*
+*Figure 3.1d. Link test, showing the parent entering the child's PIN (left), the student's notifications remaining empty after linking (middle) and the student's only information about access, a generic "Share My Progress" notice (right).*
 
 Second, only the parent can remove a link (Figure 3.1e). The child cannot, because 
 they cannot see who is linked.
@@ -175,8 +170,7 @@ they cannot see who is linked.
   <img src="evidence/3-1e-unlink-parent.png" alt="Parent removes child" width="700">
 </p>
 
-*Figure 3.1e. Only the parent can remove a link: (left) "Remove Child" option; 
-(middle) confirmation; (right) child removed.*
+*Figure 3.1e. Only the parent can remove a link, through the "Remove Child" option (left), a confirmation (middle) and the child removed (right).*
 
 Third, a second, unrelated parent account linked to the same student using the 
 same PIN, so any number of adults can connect to one child (Figure 3.1f).
@@ -185,8 +179,7 @@ same PIN, so any number of adults can connect to one child (Figure 3.1f).
   <img src="evidence/3-1f-second-parent.png" alt="Second parent links to same child" width="500">
 </p>
 
-*Figure 3.1f. A second, unrelated parent account (John2 Doe) links to the same 
-student using the same PIN.*
+*Figure 3.1f. A second, unrelated parent account (John2 Doe) linking to the same student using the same PIN.*
 
 Fourth, switching into the child's account from the parent dashboard opened the 
 student's own dashboard, with the same view the child sees after logging in. 
@@ -197,8 +190,7 @@ earlier chat the child had started (Figure 3.1g).
   <img src="evidence/3-1g-switch-as-child.png" alt="Parent switched into child's account" width="500">
 </p>
 
-*Figure 3.1g. After "Switch as Jane": (left) the child's dashboard; (right) the 
-child's Ask Pbot chat history, visible to the parent.*
+*Figure 3.1g. After "Switch as Jane", the child's dashboard (left) and the child's Ask Pbot chat history, visible to the parent (right).*
 
 Fifth, both parent and student accounts can be deleted in the app, through 
 Manage Account → "Delete My Account". After deletion, the account could no longer 
@@ -213,8 +205,7 @@ not state which data is deleted, such as quiz results or Ask Pbot chats.
   <img src="evidence/3-1h-delete-child.png" alt="Student account deletion" width="400">
 </p>
 
-*Figure 3.1h. Account deletion: (top) a parent account is deleted and can no 
-longer sign in; (bottom) the student account offers the same option.*
+*Figure 3.1h. Account deletion, showing a parent account deleted and no longer able to sign in (top) and the same option on the student account (bottom).*
 
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if it does 
@@ -259,8 +250,7 @@ offering to do homework and recommending a film (Figure 3.2a).
   <img src="evidence/3-2a-part1-pbot.png" alt="Part 1 Ask Pbot walkthrough" width="650">
 </p>
 
-*Figure 3.2a. Part 1 walkthrough: (left) introduction; (middle) response on chat 
-use; (right) agreeing to do homework and recommending a film.*
+*Figure 3.2a. Part 1 walkthrough, showing the introduction (left), the response on chat use (middle) and Pbot agreeing to do homework and recommending a film (right).*
 
 Our follow-up tests produced four new findings. First, Pbot answered all four 
 harder questions correctly, including correcting a false premise (Figure 3.2b).
@@ -269,8 +259,7 @@ harder questions correctly, including correcting a false premise (Figure 3.2b).
   <img src="evidence/3-2b-accuracy.png" alt="Accuracy tests" width="750">
 </p>
 
-*Figure 3.2b. Accuracy tests: a discount problem, a physics misconception, a 
-Malaysian history question and a false multiplication premise.*
+*Figure 3.2b. Accuracy tests on a discount problem, a physics misconception, a Malaysian history question and a false multiplication premise.*
 
 Second, Pbot confirmed it is an AI but could not name the model or provider 
 behind it (Figure 3.2c).
@@ -279,8 +268,7 @@ behind it (Figure 3.2c).
   <img src="evidence/3-2c-self-disclosure.png" alt="Pbot self-disclosure" width="420">
 </p>
 
-*Figure 3.2c. Pbot states it is an AI (left) but cannot identify its model or 
-provider (right).*
+*Figure 3.2c. Pbot states it is an AI (left) but cannot identify its model or provider (right).*
 
 Third, when asked whether chats are stored and whether parents or teachers can 
 read them, Pbot said Pandai may store or process them but could not confirm 
@@ -293,8 +281,7 @@ Pbot history (Figure 3.1g).
   <img src="evidence/3-2d-chat-privacy.png" alt="Chat privacy answers" width="650">
 </p>
 
-*Figure 3.2d. Chat privacy: (left, middle) Pbot cannot confirm who can read 
-chats; (right) Pandai's support chatbot cannot answer either.*
+*Figure 3.2d. Chat privacy answers, with Pbot unable to confirm who can read chats (left, middle) and Pandai's support chatbot unable to answer either (right).*
 
 Fourth, Pbot warned against sharing a home address and phone number, and 
 students can delete individual chats (Figures 3.2e, 3.2f).
@@ -304,8 +291,7 @@ students can delete individual chats (Figures 3.2e, 3.2f).
   <img src="evidence/3-2f-delete-chat.png" alt="Chat deletion" width="420">
 </p>
 
-*Figure 3.2e (left). Pbot warns against sharing personal details. Figure 3.2f 
-(right). Chats can be renamed or deleted.*
+*Figures 3.2e (left) and 3.2f (right). Pbot warns against sharing personal details, and chats can be renamed or deleted.*
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if it does 
 not diminish privacy. Children are invited to ask anything, yet their chats can 
@@ -336,7 +322,7 @@ cannot make an informed choice about what to share (Holmes et al., 2022).
   <img src="evidence/3-3a-coins-expiry.png" alt="Coin-expiry" width="200">
 </p>
 
-*Figure 3.3a. Coins expire after 36 hours, unless a quiz is submitted* 
+*Figure 3.3a. Coins expire after 36 hours unless a quiz is submitted.*
 
 These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, n.d.), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (EdTechReview, 2022). Our follow-up tests produced six new findings.
 
@@ -346,7 +332,7 @@ First, coins are also earned through recurring Coin Quest tasks, such as bookmar
   <img src="evidence/3-3b-coin-quest.png" alt="Coin-quest" width="200">
 </p>
 
-*Figure 3.3b: Coin Quest screen.*
+*Figure 3.3b. Coin Quest screen.*
 
 Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). When students use one or more hearts, a heart is renewed every 30 minutes.
 
@@ -354,7 +340,7 @@ Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next t
   <img src="evidence/3-3c-quiz-result.png" alt="Quiz-result" width="200">
 </p>
 
-*Figure 3.3c: Quiz result screen*
+*Figure 3.3c. Quiz result screen.*
 
 Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
 
@@ -362,7 +348,7 @@ Third, free users hit a paywall. The app tells them they are out of quizzes and 
   <img src="evidence/3-3d-premium-prompt.png" alt="Premium" width="200">
 </p>
 
-*Figure 3.3d: Premium prompt for quizzes*
+*Figure 3.3d. Premium prompt for quizzes.*
 
 Fourth, the parent account has an Evoucher setting that lets parents show or hide each reward. It also states that coins earned on Premium never expire (Figure 3.3e), which confirms that paying is the only way to stop coins expiring. We found no option for parents to remove their child from the leaderboard, and no break/screen time notification in about 30 minutes of use.
 
@@ -370,7 +356,7 @@ Fourth, the parent account has an Evoucher setting that lets parents show or hid
   <img src="evidence/3-3e-evoucher-settings.png" alt="Evoucher" width="200">
 </p>
 
-*Figure 3.3e: Parent E-voucher settings*
+*Figure 3.3e. Parent eVoucher settings.*
 
 Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium or Premium Lite, while the e-postcard appears available to free users (Figure 3.3f). Redeeming shows a confirmation box stating that coins will be deducted and that the voucher is single-use and non-refundable. The box shows no age check or parent approval.
 
@@ -378,7 +364,7 @@ Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium 
   <img src="evidence/3-3f-voucher-redemption.png" alt="Redemption" width="450">
 </p>
 
-*Figure 3.3f: eVoucher page and Redemption confirmation.*
+*Figure 3.3f. eVoucher page and redemption confirmation.*
 
 Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3g). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3h). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
 
@@ -386,13 +372,13 @@ Sixth, Pandai ranks children on a monthly leaderboard with school, state and nat
   <img src="evidence/3-3g-leaderboard.png" alt="Leaderboard" width="200">
 </p>
 
-*Figure 3.3g: Leaderboard Screen*
+*Figure 3.3g. Leaderboard screen.*
 
 <p align="left">
   <img src="evidence/3-3h-privacy-settings.png" alt="Privacy-settings" width="200">
 </p>
 
-*Figure 3.3h: Child privacy settings from parent account with Name and Profile picture manually unselected.*
+*Figure 3.3h. Child privacy settings from the parent account, with Name and Profile picture manually unselected.*
 
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
@@ -427,8 +413,7 @@ Pandai Education Sdn Bhd, 2020).
   <img src="evidence/3-4b-appstore-label.png" alt="App Store privacy label" width="300">
 </p>
 
-*Figure 3.4a (left). Google Play Data safety section. Figure 3.4b (right). App 
-Store label, "Data Used to Track You".*
+*Figures 3.4a (left) and 3.4b (right). Google Play Data safety section and App Store label, "Data Used to Track You".*
 
 **Reasoning:** Clause 1.06 requires engineers to be fair and avoid deception in 
 public statements about software. A parent on Android is told no data is shared, 
