@@ -19,20 +19,20 @@ Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that
 offers curriculum-aligned quizzes, live tuition, an AI study assistant via Ask Pbot 
 and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, 
 n.d.-a). Founded in January 2020, it grew rapidly during pandemic school closures 
-(EdTechReview, 2022). It follows a freemium model where a basic version is free, while 
+(Pathak, 2022). It follows a freemium model where a basic version is free, while 
 full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
 
 Its audience is overwhelmingly young. Three-quarters of its users are primary 
-students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, n.d.). 
+students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). 
 Parents and teachers are secondary users, with dedicated dashboards for monitoring 
 students and setting work.
 
 Pandai is significant in Malaysia for three reasons. First, it operates at scale, 
-with the company reporting over one million users (BFM, 2025). Second, it is 
+with the company reporting over one million users (BFM 89.9, 2025). Second, it is 
 expanding into public education, partnering with the Ministry of Education to 
 introduce its AI tools in schools (500 Global, 2025). Third, it has a commercial 
 interest in engagement: its CEO has stated an aim to increase daily usage from 
-57 to 90 minutes (EdTechReview, 2022). Given its large child user base and its 
+57 to 90 minutes (Pathak, 2022). Given its large child user base and its 
 interest in their time, Pandai deserves a careful ethical review.
 
 In Part 1, we identified four issues, which are children's data and consent, AI chatbot 
@@ -322,7 +322,7 @@ cannot make an informed choice about what to share (Holmes et al., 2022).
 
 *Figure 3.3a. Coins expire after 36 hours unless a quiz is submitted.*
 
-These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, n.d.), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (EdTechReview, 2022). Our follow-up tests produced six new findings.
+These features reach a young audience, since three-quarters of Pandai's users are primary students aged 7 to 12 (MIT Solve, 2024), and Pandai's CEO has stated an aim to raise average daily use from 57 to 90 minutes (Pathak, 2022). Our follow-up tests produced six new findings.
 
 First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than just learning outcomes.
 
@@ -381,7 +381,7 @@ Sixth, Pandai ranks children on a monthly leaderboard with school, state and nat
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if they have a well-founded belief that it does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps. It frames the reward as something the child will lose, and the only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily Coin Quest tasks, streaks, a coin cost for new topics and a four-quiz cap for free users add further reasons to return every day and to pay. This matches the CEO's usage target, and the absence of break reminders and time limits means nothing in the design pushes the other way. Under Kim and Werbach's (2016) test, gamification is ethical only when it respects users' autonomy and serves their interests. Children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022), so their autonomy is weak from the start. The parent setting helps, but it controls only which rewards are visible, not the pressure that earns them.
 The leaderboard's main problem is exposure, which engages the privacy limb of Clause 1.03. However the hide settings mitigate this. Research on leaderboards for children is mixed. Almo et al. (2024) report that leaderboards can demotivate children and may harm those prone to anxiety, while Nuijten et al. (2021) found that team-based comparison motivated preadolescents more than individual competition.
-Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the ICO's (2020) Children's Code, which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
+Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the Children's Code of the Information Commissioner's Office [ICO] (2020), which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
 
 **Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
 
@@ -450,7 +450,7 @@ a public leaderboard add further reasons to return and to pay (Figures 3.3b,
 3.3d, 3.3g). The dilemma for Pandai's developers is: should they keep 
 loss-framed, subscription-linked rewards that may increase children's practice, 
 when these rewards also serve the company's aim of raising daily use 
-(EdTechReview, 2022)?
+(Pathak, 2022)?
 
 ### 4.2 Utilitarianism
 
@@ -460,8 +460,7 @@ the greatest overall wellbeing for everyone affected (Mill, 1863).
 **Benefits:** Since coins are earned by completing quizzes, the rewards 
 encourage regular practice, and daily tasks give children a routine. 
 Subscription revenue keeps a free tier available to families who cannot pay, 
-which matters when around a quarter of users live in rural areas (MIT Solve, 
-n.d.). Parents can hide vouchers and children's profile details can be hidden 
+which matters when around a quarter of users live in rural areas (MIT Solve, 2024). Parents can hide vouchers and children's profile details can be hidden 
 (Figures 3.3e, 3.3h), which reduces some harms.
 
 **Harms:** Expiry frames coins as something the child will lose, and the only 
@@ -636,7 +635,7 @@ consistent (Table 1), name the third parties that receive data, explain what
 store's rules separately is not enough.
 
 **Utilitarian:** Parents can only weigh the risks with an accurate picture, and 
-one clear disclosure helps over one million users (BFM, 2025) at little cost.
+one clear disclosure helps over one million users (BFM 89.9, 2025) at little cost.
 
 ### 6.5 Review Ethics Before Release (All Issues; Clauses 1.02, 2.07)
 
