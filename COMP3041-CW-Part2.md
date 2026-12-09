@@ -333,7 +333,7 @@ cannot make an informed choice about what to share (Holmes et al., 2022).
 **Evidence:** We found that coins expire after 36 hours unless a quiz is submitted, and that the prompt offers a subscription to keep them (Figure 3.3a).
 
 <p align="left">
-  <img src="evidence\3-3a-coins-expiry.png" alt="Coin-expiry" width="200">
+  <img src="evidence/3-3a-coins-expiry.png" alt="Coin-expiry" width="200">
 </p>
 
 *Figure 3.3a. Coins expire after 36 hours, unless a quiz is submitted* 
@@ -343,7 +343,7 @@ These features reach a young audience, since three-quarters of Pandai's users ar
 First, coins are also earned through recurring Coin Quest tasks, such as bookmarking 16 questions daily for six coins or five questions monthly for two (Figure 3.3b). Daily tasks give children a reason to open the app every day, and they reward activity such as bookmarking rather than just learning outcomes.
 
 <p align="left">
-  <img src="evidence\3-3b-coin-quest.png" alt="Coin-quest" width="200">
+  <img src="evidence/3-3b-coin-quest.png" alt="Coin-quest" width="200">
 </p>
 
 *Figure 3.3b: Coin Quest screen.*
@@ -351,7 +351,7 @@ First, coins are also earned through recurring Coin Quest tasks, such as bookmar
 Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next topic costs a coin unless 12 stars are earned. "Practice New Set" is tagged Premium (Figure 3.3c). When students use one or more hearts, a heart is renewed every 30 minutes.
 
 <p align="left">
-  <img src="evidence\3-3c-quiz-result.png" alt="Quiz-result" width="200">
+  <img src="evidence/3-3c-quiz-result.png" alt="Quiz-result" width="200">
 </p>
 
 *Figure 3.3c: Quiz result screen*
@@ -359,7 +359,7 @@ Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next t
 Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
 
 <p align="left">
-  <img src="evidence\3-3d-premium-prompt.png" alt="Premium" width="200">
+  <img src="evidence/3-3d-premium-prompt.png" alt="Premium" width="200">
 </p>
 
 *Figure 3.3d: Premium prompt for quizzes*
@@ -367,7 +367,7 @@ Third, free users hit a paywall. The app tells them they are out of quizzes and 
 Fourth, the parent account has an Evoucher setting that lets parents show or hide each reward. It also states that coins earned on Premium never expire (Figure 3.3e), which confirms that paying is the only way to stop coins expiring. We found no option for parents to remove their child from the leaderboard, and no break/screen time notification in about 30 minutes of use.
 
 <p align="left">
-  <img src="evidence\3-3e-evoucher-settings.png" alt="Evoucher" width="200">
+  <img src="evidence/3-3e-evoucher-settings.png" alt="Evoucher" width="200">
 </p>
 
 *Figure 3.3e: Parent E-voucher settings*
@@ -375,7 +375,7 @@ Fourth, the parent account has an Evoucher setting that lets parents show or hid
 Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium or Premium Lite, while the e-postcard appears available to free users (Figure 3.3f). Redeeming shows a confirmation box stating that coins will be deducted and that the voucher is single-use and non-refundable. The box shows no age check or parent approval.
 
 <p align="left">
-  <img src="evidence\3-3f-voucher-redemption.png" alt="Redemption" width="450">
+  <img src="evidence/3-3f-voucher-redemption.png" alt="Redemption" width="450">
 </p>
 
 *Figure 3.3f: eVoucher page and Redemption confirmation.*
@@ -383,13 +383,13 @@ Fifth, the eVoucher page lists gaming credit and other vouchers, tagged Premium 
 Sixth, Pandai ranks children on a monthly leaderboard with school, state and national tabs, showing names, photos and scores (Figure 3.3h). The child privacy setting allows the options for profile picture and name, school, year, birthday, age and location, etc. to be hidden, but by default, these fields are selected to be displayed. (Figure 3.3g). Pandai describes the profile as an online resume to be noticed by future schools and employers. 
 
 <p align="left">
-  <img src="evidence\3-3g-privacy-settings.png" alt="Privacy-settings" width="200">
+  <img src="evidence/3-3g-privacy-settings.png" alt="Privacy-settings" width="200">
 </p>
 
 *Figure 3.3g: Child privacy settings from parent account with Name and Profile picture manually unselected.*
 
 <p align="left">
-  <img src="evidence\3-3h-leaderboard.png" alt="Leaderboard" width="200">
+  <img src="evidence/3-3h-leaderboard.png" alt="Leaderboard" width="200">
 </p>
 
 *Figure 3.3h: Leaderboard Screen*
