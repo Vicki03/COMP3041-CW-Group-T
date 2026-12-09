@@ -23,20 +23,6 @@ Pandai matters in Malaysia for three reasons. It operates at scale, with over on
 
 In Part 1, we identified four issues: children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, judges each issue against the Software Engineering Code of Ethics (SE Code; ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
 
-### 1.1 Response to Part 1 Feedback
-
-The table maps the convenor's Part 1 feedback to the sections that answer it, and shows what remains open.
-
-| Convenor's point | Where answered | Status |
-|---|---|---|
-| What do the privacy policy and terms of use say about children's data and consent? | Section 3.1 | Answered. The privacy policy deems consent given by registration. The Terms of Service require users to be over 13 and a guardian's consent for older minors, but the app accepts children from 6 (Pandai Education Sdn Bhd, 2020, 2023). |
-| Investigate the AI chatbot. | Section 3.2 | Answered with four new tests: accuracy, AI disclosure, chat privacy and personal-data warnings. We did not test whether quiz recommendations are explained. |
-| What is the company's position on behaviour shaping, and how does it justify it? | Section 3.3 | Partly answered. In the pages we reviewed, Pandai explains neither coin expiry nor vouchers. Its blog comments only on leaderboards and parental controls (Pandai Education Sdn Bhd, 2026). Its support site could not be loaded. |
-| Is cancelling easy? Are there dark patterns? | Section 3.3 | Not tested. We did not try cancelling Premium. The Terms of Service say users can cancel at any time and that payments are non-refundable (Pandai Education Sdn Bhd, 2023). Loss-framed coin expiry and subscription prompts are analysed as manipulative design (Gray et al., 2018; Radesky et al., 2022). |
-| Have similar apps been studied, with similar issues? | Sections 3.1, 3.3, 3.4 and 5.4 | Partly answered through published studies of comparable apps and labels (for example Reyes et al., 2018; Khandelwal et al., 2024). We did not test other apps ourselves. |
-| Identify all involved stakeholders. | Section 2 | Answered. Direct and indirect groups are covered, including teachers who use Pandai, Google and Apple, and regulators. |
-| Detailed findings and analysis. | Sections 3 to 6 | Answered with new evidence in every issue section. |
-
 ## 2. Stakeholders
 
 Pandai affects people who use it and people who never open it. For each group, we 

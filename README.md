@@ -16,7 +16,6 @@ COMP3041 Professional Ethics · Group Coursework Part 1 & Part 2
 - Part 2 report: [COMP3041-CW-Part2.md](COMP3041-CW-Part2.md)
 
 - [1. Introduction](COMP3041-CW-Part2.md#1-introduction)
-   - [1.1 Response to Part 1 Feedback](COMP3041-CW-Part2.md#11-response-to-part-1-feedback)
 - [2. Stakeholders](COMP3041-CW-Part2.md#2-stakeholders)
    - [2.1 Direct Stakeholders](COMP3041-CW-Part2.md#21-direct-stakeholders)
    - [2.2 Indirect Stakeholders](COMP3041-CW-Part2.md#22-indirect-stakeholders)
