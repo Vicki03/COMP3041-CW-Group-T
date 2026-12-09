@@ -411,7 +411,7 @@ Kant, I. (2012). *Groundwork of the metaphysics of morals* (M. Gregor & J. Timme
 
 Khandelwal, R., Nayak, A., Chung, P., & Fawaz, K. (2024). Unpacking privacy labels: A measurement and developer perspective on Google's data safety section. In *Proceedings of the 33rd USENIX Security Symposium*. USENIX Association. https://www.usenix.org/conference/usenixsecurity24/presentation/khandelwal
 
-Khatun, M. E., Noureddine, L., [ADD REMAINING AUTHORS]. (2026). Disclosure divergence: Measuring privacy policy and data safety misalignment at scale. *Proceedings on Privacy Enhancing Technologies, 2026*(4), 213–231. https://doi.org/10.56553/popets-2026-0117
+Khatun, M. E., Noureddine, L., Bello, S., & Ali-Gombe, A. (2026). Disclosure divergence: Measuring privacy policy and data safety misalignment at scale. Proceedings on Privacy Enhancing Technologies, 2026(4), 213–231. https://doi.org/10.56553/popets-2026-0117
 
 Kim, T. W., & Werbach, K. (2016). More than just a game: Ethical issues in gamification. *Ethics and Information Technology, 18*(2), 157–173. https://doi.org/10.1007/s10676-016-9401-5
 
