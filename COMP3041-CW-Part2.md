@@ -51,63 +51,27 @@ group, we set out the features that affect them, how, and the evidence.
 
 Direct stakeholders use Pandai or make decisions about it.
 
-**Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users and 
-are affected by every issue we identified. They register with only a name, 
-username and password, with no parent step, and are then asked for a home 
-address in exchange for gifts and rewards, although this step can be skipped 
-(Figure 3.1a). They also chat with Ask Pbot, which could not explain how 
-conversations are stored (Figure 3.2d). Their routines are shaped by 
-gamification: coins expire within 36 hours unless a quiz is submitted (Figure 3.3a), national leaderboards display their names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk 
-shifting motivation from learning towards compulsive engagement (Radesky et al., 
-2022).
+**Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users. They register with only a name, username and password, then are asked for a home address in exchange for gifts, which can be skipped (Figure 3.1a). Ask Pbot could not explain how their chats are stored (Figure 3.2d). Coins expire within 36 hours unless a quiz is submitted (Figure 3.3a), leaderboards display names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk shifting motivation from learning towards compulsive engagement (Radesky et al., 2022).
 
-**Registered parents (Issues 1, 3 and 4).** Parents link to a child using only 
-a six-digit PIN, with no proof of guardianship, and can then switch into the 
-child's account without the child being notified (Figures 3.1b, 3.1d). The 
-coin-expiry prompt directs them towards a Premium subscription (Figure 3.3a). 
-They also face contradictory disclosures: Google Play states that no data is 
-shared with third parties, while the App Store lists data used to track users 
-across other companies' apps (Figures 3.4a, 3.4b). This prevents an informed choice 
-about their child's data (Arkalakis et al., 2024).
+**Registered parents (Issues 1, 3 and 4).** Parents link to a child with only a six-digit PIN and can switch into the child's account without the child being notified (Figures 3.1b, 3.1d). The coin-expiry prompt steers them towards Premium (Figure 3.3a). Contradictory store labels (Figures 3.4a, 3.4b) prevent an informed choice about their child's data (Arkalakis et al., 2024).
 
-**Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company 
-benefits commercially from easy sign-up and engagement-driven retention. Its 
-developers build the countdowns, locked chapters and AI features, yet business 
-decisions such as linking coin retention to subscriptions rest with management. 
-This places developers under the Code's duties to protect privacy and avoid 
-deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
+**Teachers who use Pandai (Issues 1 and 2).** Teachers have dashboards for monitoring students and setting work, and the student's "Share My Progress" notice says teachers can view progress (Figure 3.1d). We did not test teacher accounts, so we do not know what they can see of a child's chats or data.
 
-**Business partners (Issues 2–4).** The Ministry of Education has worked with 
-Pandai to introduce its AI tools in schools (500 Global, 2025), lending the app 
-public credibility and sharing responsibility for its data practices. Reward 
-partners reach young users through gaming vouchers (Figure 3.3f). The privacy 
-policy also permits sharing data with unnamed third parties for 
-"personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020), 
-so families cannot tell which companies receive their children's data.
+**Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company benefits commercially from easy sign-up and engagement-driven retention. Developers build the countdowns, locked chapters and AI features, yet decisions such as tying coin retention to subscriptions rest with management. This places developers under the Code's duties to protect privacy and avoid deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
+
+**Business partners (Issues 2–4).** The Ministry of Education has worked with Pandai to bring its AI tools into schools (500 Global, 2025), lending it credibility and sharing responsibility for its data practices. Reward partners reach young users through gaming vouchers (Figure 3.3f). The privacy policy permits sharing data with unnamed third parties for "personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020).
 
 ### 2.2 Indirect Stakeholders
 
-Indirect stakeholders never use Pandai themselves but are still affected by how 
-it is designed.
+Indirect stakeholders never use Pandai themselves but are still affected by how it is designed.
 
-**Legal guardians who have not registered (Issue 1).** Pandai's privacy policy 
-deems personal data relating to minors to be given "with the consent of the 
-minor's legal guardian", and treats the child's registration as that consent 
-(Pandai Education Sdn Bhd, 2020; Figure 3.1c). A guardian who has never heard of 
-Pandai therefore has consent recorded on their behalf. Their child can register 
-with no parent step and be asked for a home address (Figure 3.1a), so household 
-data may be collected without the guardian's knowledge. Guardians also cannot 
-control who gains access: any adult who obtains the child's PIN can link to the 
-account and switch into it, and more than one adult can do so (Figures 3.1b, 
-3.1f). Although accounts can be deleted, this is only possible from inside the 
-app (Figure 3.1h), which an unregistered guardian may not know exists.
+**Legal guardians who have not registered (Issue 1).** The privacy policy deems personal data about minors to be given "with the consent of the minor's legal guardian" (Pandai Education Sdn Bhd, 2020; Figure 3.1c). A guardian who has never heard of Pandai therefore has consent recorded on their behalf, and household data may be collected without their knowledge (Figure 3.1a). Any adult with the child's PIN can link and switch into the account (Figures 3.1b, 3.1f). Deletion is possible only inside the app (Figure 3.1h), which an unregistered guardian may not know exists.
 
-**Schools and non-using teachers (Issues 2 and 4).** As Pandai's work with the 
-Ministry brings it into classrooms (500 Global, 2025), schools and teachers who 
-never use the app may still be expected to recommend it. Yet Ask Pbot could not 
-explain how chats are stored (Figure 3.2d), and the privacy policy, unchanged 
-since 2020, never mentions AI (Figure 3.1c). Schools may therefore be 
-encouraging a tool whose handling of pupils' data they cannot explain to parents.
+**Schools and non-using teachers (Issues 2 and 4).** As Pandai's work with the Ministry brings it into classrooms (500 Global, 2025), schools may be expected to recommend it. Yet Ask Pbot could not explain how chats are stored (Figure 3.2d), and the privacy policy, unchanged since 2020, never mentions AI (Figure 3.1c). Schools may therefore be encouraging a tool whose data handling they cannot explain to parents.
+
+**Google and Apple (Issue 4).** The two app stores publish the labels parents rely on, and for Pandai the labels contradict each other (Figures 3.4a, 3.4b). Their own definitions explain part of the difference (Apple, n.d.; Google, n.d.), but both platforms host a children's app whose disclosures do not agree.
+
+**Malaysian regulators (Issue 1).** Pandai's policy says it protects privacy in accordance with Malaysia's Personal Data Protection Act 2010 (Pandai Education Sdn Bhd, 2020), so regulators have a stake in whether that holds for children's data. We did not assess legal compliance.
 
 ## 3. SE Code Analysis
 
