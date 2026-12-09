@@ -15,32 +15,27 @@
 
 ## 1. Introduction
 
-Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that 
-offers curriculum-aligned quizzes, live tuition, an AI study assistant via Ask Pbot 
-and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, 
-n.d.-a). Founded in January 2020, it grew rapidly during pandemic school closures 
-(Pathak, 2022). It follows a freemium model where a basic version is free, while 
-full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
+Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that offers curriculum-aligned quizzes, live tuition, an AI study assistant (Ask Pbot) and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, n.d.-a). Founded in January 2020, it grew rapidly during pandemic school closures (Pathak, 2022). It follows a freemium model: a basic version is free, while full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
 
-Its audience is overwhelmingly young. Three-quarters of its users are primary 
-students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). 
-Parents and teachers are secondary users, with dedicated dashboards for monitoring 
-students and setting work.
+Its audience is overwhelmingly young. Three-quarters of its users are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users, with dashboards for monitoring students and setting work.
 
-Pandai is significant in Malaysia for three reasons. First, it operates at scale, 
-with the company reporting over one million users (BFM 89.9, 2025). Second, it is 
-expanding into public education, partnering with the Ministry of Education to 
-introduce its AI tools in schools (500 Global, 2025). Third, it has a commercial 
-interest in engagement: its CEO has stated an aim to increase daily usage from 
-57 to 90 minutes (Pathak, 2022). Given its large child user base and its 
-interest in their time, Pandai deserves a careful ethical review.
+Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025). It is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). And it has a commercial interest in engagement: its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022). Given its large child user base and its interest in their time, Pandai deserves a careful ethical review.
 
-In Part 1, we identified four issues, which are children's data and consent, AI chatbot 
-transparency, behaviour shaping through rewards, and inconsistent privacy 
-disclosures. This report extends that work with new first-hand evidence, 
-evaluates each issue against the Software Engineering Code of Ethics 
-(ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the 
-Code falls short.
+In Part 1, we identified four issues: children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, evaluates each issue against the Software Engineering Code of Ethics (ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
+
+### 1.1 Response to Part 1 Feedback
+
+The convenor's Part 1 feedback raised the points below. The table shows where each is answered and what remains open.
+
+| Convenor's point | Where answered | Status |
+|---|---|---|
+| What do the privacy policy and terms of use say about children's data and consent? | Section 3.1 | Answered. The privacy policy deems consent given by registration. The Terms of Service require users to be over 13 and a guardian's consent for older minors, but the app accepts children from 6 (Pandai Education Sdn Bhd, 2020, 2023). |
+| Investigate the AI chatbot. | Section 3.2 | Answered with four new tests: accuracy, AI disclosure, chat privacy and personal-data warnings. We did not test whether quiz recommendations are explained. |
+| What is the company's position on behaviour shaping, and how does it justify it? | Section 3.3 | Partly answered. In the pages we reviewed, Pandai explains neither coin expiry nor vouchers. Its blog comments only on leaderboards and parental controls (Pandai Education Sdn Bhd, 2026). Its support site could not be loaded. |
+| Is cancelling easy? Are there dark patterns? | Section 3.3 | Not tested. We did not try cancelling Premium. The Terms of Service say users can cancel at any time and that payments are non-refundable (Pandai Education Sdn Bhd, 2023). Loss-framed coin expiry and subscription prompts are analysed as manipulative design (Gray et al., 2018; Radesky et al., 2022). |
+| Have similar apps been studied, with similar issues? | Sections 3.1, 3.3, 3.4 and 5.4 | Partly answered through published studies of comparable apps and labels (for example Reyes et al., 2018; Khandelwal et al., 2024). We did not test other apps ourselves. |
+| Identify all involved stakeholders. | Section 2 | Answered. Direct and indirect groups are covered, including teachers who use Pandai, Google and Apple, and regulators. |
+| Detailed findings and analysis. | Sections 3 to 6 | Answered with new evidence in every issue section. |
 
 ## 2. Stakeholders
 
