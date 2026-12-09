@@ -541,3 +541,56 @@ respects users' autonomy. Second, the utilitarian calculation rests on learning
 benefits we could not measure, while the pressures are visible in our evidence. 
 Utilitarianism remains useful, however, in showing that these features can be 
 changed without abandoning gamification. Section 6 builds on both conclusions.
+
+## 5. Critical Reflection
+
+### 5.1 What the Code Covers
+
+The SE Code worked best where we had direct evidence from testing. Our linking 
+and "Switch as" tests showed clear breaches of Clauses 1.03 and 3.12 
+(Section 3.1). The Code also let us credit what Pandai does well: account 
+deletion works, and Ask Pbot answered accurately and disclosed that it is an AI 
+(Section 3.2). Where we relied on store labels and the privacy policy, our 
+verdicts were more cautious, because each label may follow its own store's 
+rules (Section 3.4).
+
+### 5.2 Where the Code Falls Short
+
+We found three limits. First, Clause 1.03 asks engineers to hold a 
+"well-founded belief" that software does not diminish privacy or quality of 
+life. As outsiders, we could not prove that Pandai's rewards harm children; we 
+could only show reasons to doubt that belief (Section 3.3). Second, the Code is 
+written for individual engineers, but many problems we found, such as tying coin 
+permanence to Premium, are business decisions. We could not see whether any 
+developer raised concerns under Clause 2.07, so we could not judge it. Third, 
+the Code does not say what to do when protecting a child conflicts with their 
+privacy. A parent reading a child's Ask Pbot chats may keep them safe, but it 
+also removes the child's privacy, and Clauses 1.03 and 3.12 give no way to weigh 
+the two (Sections 3.1, 3.2).
+
+### 5.3 What the Theories Add
+
+The theories helped where the Code could give only partial verdicts. Kantian 
+deontology made us view Issue 3 from the child's side: using a child's fear of 
+losing coins to sell subscriptions treats the child as a means to an end. 
+Utilitarianism made us take the benefits seriously, such as the free tier and 
+regular practice, but it also showed how little we could measure, since research 
+on rewards and leaderboards for children is mixed (Almo et al., 2024; Nuijten 
+et al., 2021). Overall, the Code and Kantian deontology agreed on what must be 
+protected, while utilitarianism made that protection depend on outcomes we 
+could not observe.
+
+### 5.4 Professional Responsibility and Limits
+
+This review changed our view of what an engineer owes. Checking clauses is not 
+enough when the Code is silent or the decision lies with management, and legal 
+compliance, such as Pandai's reference to the Personal Data Protection Act 2010, 
+does not settle the ethical question (Section 3.1). Engineers who build 
+countdowns, PIN linking and chatbots for children should ask whom each feature 
+affects, and should raise and record their concerns. Pandai is also not unusual: 
+studies find similar consent and disclosure gaps across many apps (Reyes et al., 
+2018; Khatun et al., 2026), so app stores and regulators share responsibility. 
+Finally, our findings have limits. We tested with our own accounts, captured the 
+labels and policy at one point in time, and could not see Pandai's internal 
+decisions or data flows. Our verdicts therefore reflect what users can observe, 
+not what Pandai intended.
