@@ -649,6 +649,8 @@ Pandai Education Sdn Bhd. (n.d.-b). *Pandai Premium*. Retrieved November 20, 202
 
 Pandai Education Sdn Bhd. (2020). *Privacy policy*. Retrieved November 20, 2026, from https://pandai.org/en/privacy-policy
 
+Pandai Education Sdn Bhd. (2023). *Terms of service* (Effective 1 August 2023). Retrieved December 9, 2026, from https://pandai.org/en/terms-of-service
+
 Pandai Support. (n.d.). *How much does Pandai Premium subscription cost?* Retrieved December 9, 2026, from https://support.pandai.org/article/how-much-does-pandai-premium-subscription-cost
 
 Pathak, S. (2022, January 5). *Malaysian EdTech Pandai raises $2M in pre-seed led by Y Combinator, GFC, 500 Global*. EdTechReview. https://edtechreview.in/?p=44338
