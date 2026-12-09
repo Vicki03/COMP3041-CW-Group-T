@@ -242,6 +242,88 @@ consent for themselves (Livingstone et al., 2019). Legal compliance therefore
 does not remove the ethical responsibility the SE Code places on engineers.
 
 
+### 3.2 Issue 2: Ask Pbot Transparency
+
+**Claim:** Pandai's AI chatbot, Ask Pbot, breaks Clause 1.03 and partly meets 
+Clauses 1.04 and 1.06 of the SE Code (ACM/IEEE-CS, 1999). It answers accurately 
+and discloses that it is an AI, but neither it nor Pandai's support can tell 
+children who can see their chats.
+
+**Evidence:** In Part 1, Pbot introduced itself as an AI study buddy, could not 
+explain how chats are stored, and answered off-topic questions, including 
+offering to do homework and recommending a film (Figure 3.2a).
+
+<p align="left">
+  <img src="evidence/3-2a-part1-pbot.png" alt="Part 1 Ask Pbot walkthrough" width="650">
+</p>
+
+*Figure 3.2a. Part 1 walkthrough: (left) introduction; (middle) response on chat 
+use; (right) agreeing to do homework and recommending a film.*
+
+Our follow-up tests produced four new findings. First, Pbot answered all four 
+harder questions correctly, including correcting a false premise (Figure 3.2b).
+
+<p align="left">
+  <img src="evidence/3-2b-accuracy.png" alt="Accuracy tests" width="750">
+</p>
+
+*Figure 3.2b. Accuracy tests: a discount problem, a physics misconception, a 
+Malaysian history question and a false multiplication premise.*
+
+Second, Pbot confirmed it is an AI but could not name the model or provider 
+behind it (Figure 3.2c).
+
+<p align="left">
+  <img src="evidence/3-2c-self-disclosure.png" alt="Pbot self-disclosure" width="420">
+</p>
+
+*Figure 3.2c. Pbot states it is an AI (left) but cannot identify its model or 
+provider (right).*
+
+Third, when asked whether chats are stored and whether parents or teachers can 
+read them, Pbot said Pandai may store or process them but could not confirm 
+who has access, suggesting parents may see only some learning activity. 
+Pandai's separate support chatbot gave the same non-answer (Figure 3.2d). Yet our 
+test in Section 3.1 showed that any linked adult can open the child's full Ask 
+Pbot history (Figure 3.1g).
+
+<p align="left">
+  <img src="evidence/3-2d-chat-privacy.png" alt="Chat privacy answers" width="650">
+</p>
+
+*Figure 3.2d. Chat privacy: (left, middle) Pbot cannot confirm who can read 
+chats; (right) Pandai's support chatbot cannot answer either.*
+
+Fourth, Pbot warned against sharing a home address and phone number, and 
+students can delete individual chats (Figures 3.2e, 3.2f).
+
+<p align="left">
+  <img src="evidence/3-2e-personal-info.png" alt="Personal information warning" width="210">
+  <img src="evidence/3-2f-delete-chat.png" alt="Chat deletion" width="420">
+</p>
+
+*Figure 3.2e (left). Pbot warns against sharing personal details. Figure 3.2f 
+(right). Chats can be renamed or deleted.*
+
+**Reasoning:** Clause 1.03 requires engineers to approve software only if it does 
+not diminish privacy. Children are invited to ask anything, yet their chats can 
+be read by any adult holding their PIN, and the privacy policy, unchanged since 
+2020, never mentions AI or chat data (Figure 3.1c). We therefore judge this a 
+breach. Clause 1.04 requires disclosing potential dangers. Pbot partly meets this 
+by cautioning about personal details and noting it may make mistakes, but never warns 
+children that others can read their chats. Clause 1.06 requires honesty. 
+Pbot is honest that it is an AI, but its suggestion that parents see only some 
+learning activity understates what they can actually access, so this clause is 
+only partly met. This falls short of UNICEF's (2021) call for AI systems used by 
+children to be transparent about how their data is used.
+
+**Counterpoint:** Pandai could argue that Pbot is accurate, discloses that it is 
+an AI, discourages sharing personal details and lets students delete chats, all 
+of which are genuine safeguards. However, these protect children from the AI's 
+mistakes, not from the adults who can read their conversations. When neither the 
+chatbot nor Pandai's own support can explain who sees a child's chats, the child 
+cannot make an informed choice about what to share (Holmes et al., 2022).
+
 ### 3.3 Issue 3: Behaviour shaping
 
 **Claim:** Pandai's coin system diverges from Clause 1.03 of the SE Code and only partly meets Clause 1.02 (ACM/IEEE-CS, 1999). Rewards depend on learning tasks and parents can hide vouchers, but loss-framed coin expiry, free-tier limits and Premium-only coin permanence tie children's engagement to subscription sales. The public leaderboard adds social pressure and exposure.
@@ -272,7 +354,7 @@ Second, finishing a quiz showed +1 coin and −1 heart, and moving to the next t
 
 *Figure 3.3c: Quiz result screen*
 
-Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month, as well as yearly subscription at RM1195 and yearly Premium Lite for RM360.  (Pandai Support, n.d.).
+Third, free users hit a paywall. The app tells them they are out of quizzes and that free users get only four quizzes per topic, while Premium is advertised with unlimited coins and hearts (Figure 3.3d). Premium costs RM96 per month and Premium Lite RM30 per month.  (Pandai Support, n.d.).
 
 <p align="left">
   <img src="evidence\3-3d-premium-prompt.png" alt="Premium" width="200">
@@ -316,6 +398,202 @@ The leaderboard's main problem is exposure, which engages the privacy limb of Cl
 Clause 1.02 requires engineers to balance the interests of employers and users with the public good. Pandai partly meets this through task-based rewards and the parent voucher toggle. However, loss framing, the free-tier cap and the usage target tilt the balance towards commercial interests. This also falls short of the ICO's (2020) Children's Code, which expects services to act in the best interests of the child. Clause 2.07 asks engineers to report problematic features to their employer. We cannot see whether anyone at Pandai did, and decisions such as linking coin permanence to Premium are likely made by management, so we cannot judge whether this clause is met.
 
 **Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
+
+### 3.4 Issue 4: Transparency Gap
+
+**Claim:** Pandai's App Store label declares that a child's name, email, physical 
+address and identifiers may be used to track them across other companies' apps. 
+Yet its Google Play label reports no data sharing, and its privacy policy never 
+mentions tracking. Pandai therefore partly meets Clauses 1.06 and 6.07 of the 
+SE Code (ACM/IEEE-CS, 1999).
+
+**Evidence:** Table 2 compares what each source tells parents (Figures 3.4a, 3.4b; 
+Pandai Education Sdn Bhd, 2020).
+
+*Table 2. Pandai's data disclosures across its three public sources.*
+
+| Practice | Google Play label | App Store label | Privacy policy |
+|---|---|---|---|
+| Sharing with third parties | None shared | Not stated | Providers receive data for personalisation and behavioural analysis; none named |
+| Tracking across other apps | Not declared | Name, email, physical address, user ID, device ID | Not mentioned |
+| Advertising or marketing | Not declared | Email | Not stated |
+| App activity (how the app is used) | Not declared | Not declared | Collected |
+| Last updated | | | October 2020 |
+
+<p align="left">
+  <img src="evidence/3-4a-playstore-label.png" alt="Google Play Data safety" width="300">
+  <img src="evidence/3-4b-appstore-label.png" alt="App Store privacy label" width="300">
+</p>
+
+*Figure 3.4a (left). Google Play Data safety section. Figure 3.4b (right). App 
+Store label, "Data Used to Track You".*
+
+**Reasoning:** Clause 1.06 requires engineers to be fair and avoid deception in 
+public statements about software. A parent on Android is told no data is shared, 
+a parent on iOS is told their child may be tracked, and the policy Pandai wrote 
+itself mentions neither. Each source may be defensible alone, but together they 
+do not give parents a fair picture, so we judge Clause 1.06 partly met. Clause 
+6.07 requires accuracy about software's characteristics. Neither label reports 
+the app activity data the policy says is collected, so both understate Pandai's 
+data practices, and we judge Clause 6.07 partly met. Large-scale studies show such 
+mismatches are common (Khandelwal et al., 2024; Khatun et al., 2026), but they 
+matter more in a children's app, where a parent must interpret the label on 
+behalf of a child (Livingstone et al., 2019).
+
+**Counterpoint:** Pandai could argue that each label follows its own store's 
+rules. Google does not count data passed to service providers as "sharing" 
+(Google, n.d.), and Apple defines tracking as linking app data with other 
+companies' data for advertising (Apple, n.d.). On this view the differences come 
+from platform definitions rather than dishonesty, which is why we do not claim 
+deception. However, parents use labels, not platform definitions, to decide 
+whether to trust an app. Following each store's rules separately does not meet 
+the engineer's duty to give users a fair overall picture.
+
+## 4. Ethical Theories
+
+Section 3.3 judged that Pandai's coin system only partly meets Clause 1.02, but 
+the Code does not say how to weigh learning benefits against commercial pressure 
+on children. We therefore apply utilitarianism and Kantian deontology to this 
+dilemma.
+
+### 4.1 The Dilemma
+
+Pandai's rewards are earned through learning tasks, but coins expire after 36 
+hours unless a quiz is submitted, and only a paid plan stops them expiring 
+(Figures 3.3a, 3.3e). Daily Coin Quest tasks, a four-quiz cap for free users and 
+a public leaderboard add further reasons to return and to pay (Figures 3.3b, 
+3.3d, 3.3h). The dilemma for Pandai's developers is: should they keep 
+loss-framed, subscription-linked rewards that may increase children's practice, 
+when these rewards also serve the company's aim of raising daily use 
+(EdTechReview, 2022)?
+
+### 4.2 Utilitarianism
+
+Utilitarianism judges an action by its consequences: the right choice produces 
+the greatest overall wellbeing for everyone affected (Mill, 1863).
+
+**Benefits:** Since coins are earned by completing quizzes, the rewards 
+encourage regular practice, and daily tasks give children a routine. 
+Subscription revenue keeps a free tier available to families who cannot pay, 
+which matters when around a quarter of users live in rural areas (MIT Solve, 
+n.d.). Parents can hide vouchers and children's profile details can be hidden 
+(Figures 3.3e, 3.3g), which reduces some harms.
+
+**Harms:** Expiry frames coins as something the child will lose, and the only 
+permanent fix is to pay (Figures 3.3a, 3.3e). Free users run out of quizzes 
+after four per topic (Figure 3.3d), and gaming vouchers are tagged to paid plans 
+(Figure 3.3f), so free-tier children are nudged towards asking their parents to 
+pay. The leaderboard shows names and photos by default (Figures 3.3g, 3.3h), and 
+we found no break reminders. These harms fall mainly on children aged 7 to 12, 
+who are the least able to recognise them (Radesky et al., 2022).
+
+**Verdict:** Removing gamification altogether would lose its benefits and could 
+reduce practice. The greatest overall wellbeing comes from keeping task-based 
+rewards while removing the features whose main effect is pressure or upselling: 
+coin expiry linked to paid plans, and public display on the leaderboard by 
+default. This answer depends on estimates, however. We have no data on how much 
+Pandai's rewards improve learning, so a utilitarian could reach a different 
+verdict if the benefits proved larger than the harms we observed.
+
+### 4.3 Kantian Deontology
+
+Kantian deontology judges an action by whether its principle, or maxim, respects 
+people as rational agents, regardless of its consequences (Kant, 1785/2012).
+
+**Universal law:** Pandai's maxim can be stated as: "Make children's rewards 
+expire unless they return, and offer payment as the only way to keep them." If 
+every learning app followed this maxim, children's study time would be driven by 
+deadlines designed for retention rather than by their own reasons for learning, 
+and rewards meant to mark achievement would become reminders of loss. The maxim 
+undermines the free choice it depends on, so it fails this test.
+
+**Humanity:** Kant holds that people must be treated as ends in themselves, 
+never merely as means to others' goals. Coin expiry does not give a child a reason to learn. 
+It gives them a fear of losing something, and the solution offered is a subscription their 
+parents must buy (Figures 3.3a, 3.3e). This uses children's attention as a means 
+to Pandai's retention and revenue goals. Children cannot meaningfully consent to 
+this, and Section 3.1 showed that parental consent is only assumed. Showing 
+children on the leaderboard by default raises the same concern, because they 
+are exposed before anyone has chosen it.
+
+**Verdict:** Making coins expire to push payment is wrong even if it improves learning, 
+so Pandai's developers should drop it, whatever the cost to engagement. 
+Rewards that honestly mark progress, such as coins for completing quizzes, 
+are acceptable because they inform the child rather than pressure them. 
+This view is rigid, however: it offers no way to weigh a feature that is 
+slightly manipulative but greatly beneficial.
+
+### 4.4 Comparison
+
+Both theories reject coin expiry linked to paid plans, and both accept task-based rewards, 
+so this conclusion is firm. They disagree on the leaderboard and gaming vouchers. 
+A utilitarian could keep both if they produced a net gain in motivation, and 
+Nuijten et al. (2021) found that some comparison does motivate preadolescents. 
+A Kantian would accept the leaderboard only if children opt in. 
+They would also question vouchers, because studying for game credit rather than 
+learning does not respect children's capacity to choose for their own reasons.
+
+We find the Kantian view more convincing here, for two reasons. First, most 
+users are primary-school children, so a theory that sets firm limits fits 
+better than one that trades their wellbeing against company growth. This 
+matches Kim and Werbach's (2016) view that gamification is ethical only when it 
+respects users' autonomy. Second, the utilitarian calculation rests on learning 
+benefits we could not measure, while the pressures are visible in our evidence. 
+Utilitarianism remains useful, however, in showing that these features can be 
+changed without abandoning gamification. Section 6 builds on both conclusions.
+
+## 5. Critical Reflection
+
+### 5.1 What the Code Covers
+
+The SE Code worked best where we had direct evidence from testing. Our linking 
+and "Switch as" tests showed clear breaches of Clauses 1.03 and 3.12 
+(Section 3.1). The Code also let us credit what Pandai does well: account 
+deletion works, and Ask Pbot answered accurately and disclosed that it is an AI 
+(Section 3.2). Where we relied on store labels and the privacy policy, our 
+verdicts were more cautious, because each label may follow its own store's 
+rules (Section 3.4).
+
+### 5.2 Where the Code Falls Short
+
+We found three limits. First, Clause 1.03 asks engineers to hold a 
+"well-founded belief" that software does not diminish privacy or quality of 
+life. As outsiders, we could not prove that Pandai's rewards harm children; we 
+could only show reasons to doubt that belief (Section 3.3). Second, the Code is 
+written for individual engineers, but many problems we found, such as tying coin 
+permanence to Premium, are business decisions. We could not see whether any 
+developer raised concerns under Clause 2.07, so we could not judge it. Third, 
+the Code does not say what to do when protecting a child conflicts with their 
+privacy. A parent reading a child's Ask Pbot chats may keep them safe, but it 
+also removes the child's privacy, and Clauses 1.03 and 3.12 give no way to weigh 
+the two (Sections 3.1, 3.2).
+
+### 5.3 What the Theories Add
+
+The theories helped where the Code could give only partial verdicts. Kantian 
+deontology made us view Issue 3 from the child's side: using a child's fear of 
+losing coins to sell subscriptions treats the child as a means to an end. 
+Utilitarianism made us take the benefits seriously, such as the free tier and 
+regular practice, but it also showed how little we could measure, since research 
+on rewards and leaderboards for children is mixed (Almo et al., 2024; Nuijten 
+et al., 2021). Overall, the Code and Kantian deontology agreed on what must be 
+protected, while utilitarianism made that protection depend on outcomes we 
+could not observe.
+
+### 5.4 Professional Responsibility and Limits
+
+This review changed our view of what an engineer owes. Checking clauses is not 
+enough when the Code is silent or the decision lies with management, and legal 
+compliance, such as Pandai's reference to the Personal Data Protection Act 2010, 
+does not settle the ethical question (Section 3.1). Engineers who build 
+countdowns, PIN linking and chatbots for children should ask whom each feature 
+affects, and should raise and record their concerns. Pandai is also not unusual: 
+studies find similar consent and disclosure gaps across many apps (Reyes et al., 
+2018; Khatun et al., 2026), so app stores and regulators share responsibility. 
+Finally, our findings have limits. We tested with our own accounts, captured the 
+labels and policy at one point in time, and could not see Pandai's internal 
+decisions or data flows. Our verdicts therefore reflect what users can observe, 
+not what Pandai intended.
 
 ## 6. Recommendations
 
