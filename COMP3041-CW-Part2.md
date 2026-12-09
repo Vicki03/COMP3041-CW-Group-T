@@ -318,34 +318,72 @@ Clause 1.02 requires engineers to balance the interests of employers and users w
 **Counterpoint:** Pandai could argue that a free tier needs a revenue model, that expiring coins and streaks encourage regular practice, that parents can hide rewards, and that students can hide their details. These are genuine benefits and safeguards, and a four-quiz cap is a normal freemium limit. Our evidence does not show that children are harmed. However, regular practice does not require loss framing, and the issue is that these pressures are applied to children who are less able to resist them. Nuijten et al. (2021) also found that engagement through comparison did not necessarily lead to more effort. On balance, Pandai's reward system offers real educational value, but its loss framing and subscription links leave children less protected than Clauses 1.02 and 1.03 expect.
 
 ## 6. Recommendations
-Each recommendation responds to one issue from Section 3 and names the SE Code clause it would help Pandai meet (ACM/IEEE-CS, 1999). We ground each one in the two theories we applied: Kantian deontology asks whether children are treated as ends in themselves, with real consent and honest information, and utilitarianism asks whether the change reduces harm at a cost that is small by comparison.
 
-**R1. Verify guardian consent and control access to children's accounts (Issue 1; Clauses 1.03, 3.12).**
-Pandai currently treats a child's registration as their guardian's consent, and any adult with a six-digit PIN can link to a child and read their chats. We recommend a guardian confirmation step at sign-up for under-13s, before any home address is requested, and parent linking that needs approval from an existing guardian. The student profile should also show which adults are linked.
+Each recommendation addresses one issue from Section 3, names the SE Code clauses 
+it would help Pandai meet (ACM/IEEE-CS, 1999), and is justified using the two 
+theories from Section 4.
 
-Deontological: Consent that nobody actually gave cannot justify collecting a child's data. Pandai uses the child as a means to its own ends, and the "deemed consent" rule could not be universalised without making consent meaningless.
-Utilitarian: One extra sign-up step costs each family about a minute. It prevents unknown adults gaining access to children's accounts and household data being collected unnoticed, so the benefit clearly outweighs the cost.
+### 6.1 Verify Guardian Consent and Control Account Access (Issue 1; Clauses 1.03, 3.12)
 
-**R2. Be honest about who can read Ask Pbot chats (Issue 2; Clauses 1.04, 1.06).**
-Pbot and Pandai's support chatbot could not say who sees a child's chats, even though any linked adult can. Pbot should tell children at the start that linked adults can read their chats, and its answers about storage should match what the system does. The privacy policy should be updated to cover AI and chat data.
+**Recommendation:** Pandai should add a guardian confirmation step at sign-up, 
+before any home address is requested. Linking a new adult should require approval 
+from an existing guardian, and the student profile should show which adults are 
+linked (Figures 3.1d, 3.1f).
 
-Deontological: A child cannot choose freely what to ask if they are misled about who is listening, and understating parental access is a form of deception.
-Utilitarian: A short notice costs almost nothing and lets children and parents decide what to share, so welfare rises.
+**Kantian:** Consent that no guardian actually gave cannot justify collecting a 
+child's data, and a "deemed consent" rule could not be universalised without 
+making consent meaningless.
 
-**R3. Reduce the pressure built into the rewards (Issue 3; Clauses 1.02, 1.03).**
-Coin expiry, the free-tier quiz cap and daily tasks push children to return every day and families to pay. We recommend four changes: stop making Premium the only way to keep coins, add a default break reminder and time limit that parents can adjust, let parents switch off the leaderboard and approve voucher redemption, and make the leaderboard opt-in for under-13s and based on school or class teams.
+**Utilitarian:** One extra step at sign-up is a small cost compared with 
+preventing unknown adults from accessing a child's account.
 
-Deontological: Loss framing aimed at 7 to 12 year olds, who struggle to recognise manipulative design (Radesky et al., 2022), treats their attention as something to extract. These changes let children study for their own reasons.
-Utilitarian: Most of the benefit (regular practice, study habits) survives without loss framing, while anxiety, overuse and pressure to pay fall. Net welfare rises, even though Pandai's usage target would likely drop.
+### 6.2 Disclose Who Can Read Ask Pbot Chats (Issue 2; Clauses 1.03, 1.04, 1.06)
 
-**R4. Give parents one consistent account of data practices (Issue 4; Clauses 1.06, 6.07).**
-The Google Play label, the App Store label and the privacy policy tell parents three different things. Pandai should align them, name the third parties that receive data, explain what "behavioural analysis" involves and review all three each year.
+**Recommendation:** Pbot should tell children at the start of a chat that linked 
+adults can read their conversations, and its answers about storage should match 
+what the system does (Figures 3.1g, 3.2d). The privacy policy should be updated 
+to cover AI and chat data.
 
-Deontological: The duty of honesty is owed to the parent making the decision, not to each store's rules, so consistent disclosure is required even if each label is defensible alone.
-Utilitarian: Parents can only weigh the risks with an accurate picture. One clear disclosure benefits over one million users at little cost.
+**Kantian:** Children cannot choose freely what to ask if they are misled about 
+who can read it.
 
-**R5. Review ethics before features ship (all issues; Clauses 1.02, 2.07).**
-Pandai should assess the impact on children's rights and data before releasing engagement or AI features, and give developers a clear way to raise concerns, so decisions like linking coins to subscriptions are not left to management alone. The Ministry of Education partnership should expand only after R1, R2 and R4 are in place, since school endorsement makes it hard for families to refuse. The ICO's (2020) Children's Code offers a ready-made benchmark.
+**Utilitarian:** A short notice costs almost nothing and lets children and 
+parents decide what to share.
 
-Deontological: Responsibility for harm cannot be passed up to management, so developers need the means to act on their duties.
-Utilitarian: Reviewing a feature before release is cheaper than fixing harms after they reach over one million users.
+### 6.3 Remove Pressure from Rewards (Issue 3; Clauses 1.02, 1.03)
+
+**Recommendation:** Pandai should stop making a paid plan the only way to keep 
+coins (Figures 3.3a, 3.3e), add a break reminder and daily time limit that 
+parents can adjust, and let parents approve voucher redemption. The leaderboard 
+should be opt-in, with names and photos hidden by default (Figures 3.3g, 3.3h).
+
+**Kantian:** As Section 4.3 argued, loss framing uses children's attention as a 
+means to revenue. These changes let children study for their own reasons.
+
+**Utilitarian:** Task-based rewards keep the main benefit, regular practice, 
+while removing features whose main effect is pressure, even if daily use falls.
+
+### 6.4 Align Data Disclosures (Issue 4; Clauses 1.06, 6.07)
+
+**Recommendation:** Pandai should make its two store labels and privacy policy 
+consistent (Table 1), name the third parties that receive data, explain what 
+"behavioural analysis" involves, and review all three each year.
+
+**Kantian:** Honesty is owed to the parent making the decision, so meeting each 
+store's rules separately is not enough.
+
+**Utilitarian:** Parents can only weigh the risks with an accurate picture, and 
+one clear disclosure helps over one million users (BFM, 2025) at little cost.
+
+### 6.5 Review Ethics Before Release (All Issues; Clauses 1.02, 2.07)
+
+**Recommendation:** Pandai should assess the impact on children before releasing 
+engagement or AI features, using the ICO's (2020) Children's Code as a benchmark, 
+and give developers a clear way to raise concerns. Its work with the Ministry of 
+Education should expand only after Recommendations 6.1, 6.2 and 6.4 are in place.
+
+**Kantian:** Developers cannot pass responsibility for harm to management, so 
+they need a way to act on their duties.
+
+**Utilitarian:** Reviewing a feature before release costs less than fixing harm 
+after it reaches over one million users.
