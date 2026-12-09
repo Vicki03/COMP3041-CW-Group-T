@@ -298,26 +298,9 @@ Pandai Education Sdn Bhd, 2020).
 
 *Figures 3.4a (left) and 3.4b (right). Google Play Data safety section and App Store label, "Data Used to Track You".*
 
-**Reasoning:** Clause 1.06 requires engineers to be fair and avoid deception in 
-public statements about software. A parent on Android is told no data is shared, 
-a parent on iOS is told their child may be tracked, and the policy Pandai wrote 
-itself mentions neither. Each source may be defensible alone, but together they 
-do not give parents a fair picture, so we judge Clause 1.06 partly met. Clause 
-6.07 requires accuracy about software's characteristics. Neither label reports 
-the app activity data the policy says is collected, so both understate Pandai's 
-data practices, and we judge Clause 6.07 partly met. Large-scale studies show such 
-mismatches are common (Khandelwal et al., 2024; Khatun et al., 2026), but they 
-matter more in a children's app, where a parent must interpret the label on 
-behalf of a child (Livingstone et al., 2019).
+**Reasoning:** Clause 1.06 requires engineers to be fair and avoid deception in public statements about software. A parent on Android is told no data is shared, a parent on iOS is told their child may be tracked, and the policy mentions neither. Each source may be defensible alone, but together they do not give parents a fair picture, so Pandai partly meets Clause 1.06. Clause 6.07 requires accuracy about software's characteristics. Neither label reports the app activity data the policy says is collected, so both understate its data practices, and Pandai partly meets Clause 6.07. Such mismatches are common (Khandelwal et al., 2024; Khatun et al., 2026), but they matter more in a children's app, where a parent must interpret the label on a child's behalf (Livingstone et al., 2019).
 
-**Counterpoint:** Pandai could argue that each label follows its own store's 
-rules. Google does not count data passed to service providers as "sharing" 
-(Google, n.d.), and Apple defines tracking as linking app data with other 
-companies' data for advertising (Apple, n.d.). On this view the differences come 
-from platform definitions rather than dishonesty, which is why we do not claim 
-deception. However, parents use labels, not platform definitions, to decide 
-whether to trust an app. Following each store's rules separately does not meet 
-the engineer's duty to give users a fair overall picture.
+**Counterpoint:** Pandai could argue that each label follows its own store's rules. Google does not count data passed to service providers as "sharing" (Google, n.d.), and Apple defines tracking as linking app data with other companies' data for advertising (Apple, n.d.). The differences may therefore come from platform definitions, not dishonesty, so we do not claim deception. However, parents use labels, not definitions, to decide whether to trust an app, and following each store's rules separately does not give users a fair overall picture.
 
 ## 4. Ethical Theories
 
