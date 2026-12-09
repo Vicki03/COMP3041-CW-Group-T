@@ -113,14 +113,9 @@ encouraging a tool whose handling of pupils' data they cannot explain to parents
 
 ### 3.1 Issue 1: Children's Data and Consent
 
-**Claim:** In how it obtains consent for children's data and controls access to 
-children's accounts, Pandai breaks Clauses 1.03 and 3.12 of the SE Code 
-(ACM/IEEE-CS, 1999), although it largely meets Clause 1.06 by offering working 
-account deletion.
+**Claim:** Pandai breaks Clauses 1.03 and 3.12 of the SE Code (ACM/IEEE-CS, 1999) in how it obtains consent for children's data and controls access to their accounts. It partly meets Clause 1.06, because account deletion works but is not explained.
 
-**Evidence:** Pandai enforces an age range of 6 to 18 at sign-up, so it knows 
-every student user is a minor. Yet consent is implied by registration alone, with 
-no parent step (Figure 3.1a).
+**Evidence:** Pandai enforces an age range of 6 to 18, so it knows every student is a minor. Yet consent is implied by registration alone (Figure 3.1a).
 
 <p align="left">
   <img src="evidence/3-1a-signup.png" alt="Student sign-up screens" width="750">
@@ -128,8 +123,7 @@ no parent step (Figure 3.1a).
 
 *Figure 3.1a. Student sign-up screens, showing consent implied by registering (left), the enforced age range of 6–18 (middle) and a home address request with a Skip option (right).*
 
-Parent linking is optional and requires only the child's six-digit PIN, after 
-which the parent can switch into the child's account (Figure 3.1b).
+Parent linking is optional and needs only the child's six-digit PIN, after which the parent can switch into the child's account (Figure 3.1b).
 
 <p align="left">
   <img src="evidence/3-1b-parent-link.png" alt="Parent linking by PIN" width="750">
@@ -137,10 +131,7 @@ which the parent can switch into the child's account (Figure 3.1b).
 
 *Figure 3.1b. Parent account screens, showing a child added using only a six-digit PIN (left), confirmation of the link (middle) and a dashboard with "Switch as" access to the child's account (right).*
 
-The privacy policy deems any data relating to minors to be given "with the consent 
-of the minor's legal guardian", treating the child's registration as that consent. 
-It also remains dated 7 October 2020, predating the AI features added since 
-(Pandai Education Sdn Bhd, 2020; Figure 3.1c).
+The privacy policy deems data about minors to be given "with the consent of the minor's legal guardian", and says this consent "is deemed to be provided by your registration". It is still dated 7 October 2020, before the AI features were added (Pandai Education Sdn Bhd, 2020; Figure 3.1c). The Terms of Service require users to be "over the age of thirteen (13) years old" and say a parent or guardian "must consent" for older minors (Pandai Education Sdn Bhd, 2023). The app accepts children from 6, so the Terms do not address its youngest users.
 
 <p align="left">
   <img src="evidence/3-1c-policy.png" alt="Pandai privacy policy" width="300">
@@ -148,10 +139,7 @@ It also remains dated 7 October 2020, predating the AI features added since
 
 *Figure 3.1c. Pandai's privacy policy, effective 7 October 2020.*
 
-Our follow-up tests produced five new findings. First, when a parent linked to a 
-student account, the student received no notification, and the student profile 
-offers no way to see which adults are linked. The student is told only in general 
-terms that parents and teachers can view their progress (Figure 3.1d).
+Our follow-up tests produced five new findings. First, when a parent linked, the student received no notification and could not see which adults were linked. The only notice is a general statement that parents and teachers can view progress (Figure 3.1d).
 
 <p align="left">
   <img src="evidence/3-1d-link-parent.png" alt="Parent enters child's PIN" width="230">
@@ -161,8 +149,7 @@ terms that parents and teachers can view their progress (Figure 3.1d).
 
 *Figure 3.1d. Link test, showing the parent entering the child's PIN (left), the student's notifications remaining empty after linking (middle) and the student's only information about access, a generic "Share My Progress" notice (right).*
 
-Second, only the parent can remove a link (Figure 3.1e). The child cannot, because 
-they cannot see who is linked.
+Second, only the parent can remove a link (Figure 3.1e).
 
 <p align="left">
   <img src="evidence/3-1e-unlink-parent.png" alt="Parent removes child" width="700">
@@ -170,8 +157,7 @@ they cannot see who is linked.
 
 *Figure 3.1e. Only the parent can remove a link, through the "Remove Child" option (left), a confirmation (middle) and the child removed (right).*
 
-Third, a second, unrelated parent account linked to the same student using the 
-same PIN, so any number of adults can connect to one child (Figure 3.1f).
+Third, a second, unrelated parent linked to the same student with the same PIN, so any number of adults can connect to one child (Figure 3.1f).
 
 <p align="left">
   <img src="evidence/3-1f-second-parent.png" alt="Second parent links to same child" width="500">
@@ -179,10 +165,7 @@ same PIN, so any number of adults can connect to one child (Figure 3.1f).
 
 *Figure 3.1f. A second, unrelated parent account (John2 Doe) linking to the same student using the same PIN.*
 
-Fourth, switching into the child's account from the parent dashboard opened the 
-student's own dashboard, with the same view the child sees after logging in. 
-From there, the parent could open the child's Ask Pbot history, including an 
-earlier chat the child had started (Figure 3.1g).
+Fourth, "Switch as" opened the student's own dashboard, and the parent could open the child's Ask Pbot history (Figure 3.1g).
 
 <p align="left">
   <img src="evidence/3-1g-switch-as-child.png" alt="Parent switched into child's account" width="500">
@@ -190,11 +173,7 @@ earlier chat the child had started (Figure 3.1g).
 
 *Figure 3.1g. After "Switch as Jane", the child's dashboard (left) and the child's Ask Pbot chat history, visible to the parent (right).*
 
-Fifth, both parent and student accounts can be deleted in the app, through 
-Manage Account → "Delete My Account". After deletion, the account could no longer 
-sign in ("User not found"), and the deleted student no longer appeared on the 
-linked parent's dashboard (Figure 3.1h). However, the confirmation message does 
-not state which data is deleted, such as quiz results or Ask Pbot chats.
+Fifth, both account types can be deleted in the app, through Manage Account → "Delete My Account". The deleted account could no longer sign in, and the student disappeared from the parent's dashboard (Figure 3.1h). However, the confirmation does not state which data is deleted, such as quiz results or Ask Pbot chats. The privacy policy promises that users can "update, manage, export, and delete" their information but does not say how (Pandai Education Sdn Bhd, 2020).
 
 <p align="left">
   <img src="evidence/3-1h-delete-parent.png" alt="Parent account deletion" width="600">
@@ -205,33 +184,9 @@ not state which data is deleted, such as quiz results or Ask Pbot chats.
 
 *Figure 3.1h. Account deletion, showing a parent account deleted and no longer able to sign in (top) and the same option on the student account (bottom).*
 
+**Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Deeming a guardian to have consented through a child's registration means data from known minors is collected without adult involvement. This matches the pattern Reyes et al. (2018) found across child-directed apps, so Pandai breaks Clause 1.03. Clause 3.12 requires software that respects the privacy of those it affects. Any adult holding the PIN can link to a child and read their Ask Pbot history, while the child is not told and cannot see or remove them. This contradicts the policy's promise to put users "in control" (Pandai Education Sdn Bhd, 2020), so Pandai breaks Clause 3.12. Clause 1.06 requires honesty about software. Pandai partly meets it: deletion works as promised, but neither the confirmation nor the policy explains what is removed, so users cannot check the promise is fully kept.
 
-**Reasoning:** Clause 1.03 requires engineers to approve software only if it does 
-not diminish privacy. Deeming a guardian to have consented through a child's 
-registration means data from known minors is collected without any adult 
-involvement, matching the pattern Reyes et al. (2018) found across child-directed 
-apps. We therefore judge this a breach. Clause 3.12 requires software that 
-respects the privacy of those it affects. Sign-up collects only a name, username 
-and password, but the link tests reveal a more serious gap. Any number of adults 
-holding the PIN can link to a child, switch into their account and view their 
-Ask Pbot history, while the child receives no notification and cannot see or 
-remove those links. This contradicts the policy's own promise to put users "in 
-control" of their information (Pandai Education Sdn Bhd, 2020), so we judge 
-Clause 3.12 breached. Clause 1.06 requires honesty about software, and here 
-Pandai largely meets it: the policy promises that users can delete their 
-information, and our test confirmed a working in-app deletion. The confirmation 
-message, however, does not explain what is removed, so users cannot verify that 
-the promise is fully kept.
-
-**Counterpoint:** Pandai could argue that it minimises data at sign-up, that the 
-address request can be skipped, that parental oversight protects children, and 
-that its policy references Malaysia's Personal Data Protection Act 2010. 
-Oversight by a genuine parent is legitimate, but the system cannot tell a parent 
-from any other adult who obtains the PIN. And even if the practice is lawful, 
-children understand commercial uses of their data poorly and cannot reliably 
-consent for themselves (Livingstone et al., 2019). Legal compliance therefore 
-does not remove the ethical responsibility the SE Code places on engineers.
-
+**Counterpoint:** Pandai could argue that it minimises data at sign-up, that the address request can be skipped, that parental oversight protects children, and that its policy cites Malaysia's Personal Data Protection Act 2010. Oversight by a genuine parent is legitimate, but the system cannot tell a parent from any other adult with the PIN. Even if lawful, children understand commercial uses of their data poorly and cannot reliably consent for themselves (Livingstone et al., 2019). Legal compliance does not remove the responsibility the SE Code places on engineers.
 
 ### 3.2 Issue 2: Ask Pbot Transparency
 
