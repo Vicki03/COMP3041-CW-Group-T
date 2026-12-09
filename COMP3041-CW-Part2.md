@@ -306,39 +306,39 @@ Section 3.3 judged that Pandai's coin system partly meets Clauses 1.02 and 1.03,
 
 ### 4.1 The Dilemma
 
-Pandai's rewards are earned through learning tasks, but coins expire after 36 hours unless a quiz is submitted, and only a paid plan stops this (Figures 3.3a, 3.3e). Coin Quest tasks, a four-quiz cap for free users and a public leaderboard add reasons to return and to pay (Figures 3.3b, 3.3d, 3.3g). The dilemma for Pandai's developers is: should they keep loss-framed, subscription-linked rewards that may increase practice, when these also serve the company's aim of raising daily use (Pathak, 2022)?
+Pandai's rewards are earned through learning tasks, but coins expire after 36 hours unless a quiz is submitted, and only a paid plan stops this (Figures 3.3a, 3.3e). Coin Quest tasks, a four-quiz cap and a public leaderboard add reasons to return and to pay (Figures 3.3b, 3.3d, 3.3g). Should developers keep loss-framed, subscription-linked rewards that may increase practice, when they also serve the company's aim of raising daily use (Pathak, 2022)?
 
 ### 4.2 Utilitarianism
 
 Utilitarianism judges an action by its consequences: the right choice produces the greatest overall wellbeing for everyone affected (Mill, 1863).
 
-**Benefits:** Coins are earned by completing quizzes, so rewards encourage regular practice. Subscription revenue keeps a free tier available to families who cannot pay, which matters when around a quarter of users live in rural areas (MIT Solve, 2024). Parents can hide vouchers and children's profile details (Figures 3.3e, 3.3h).
+**Benefits:** Coins are earned by completing quizzes, so rewards encourage regular practice. Subscription revenue keeps a free tier open to families who cannot pay, which matters when a quarter of users live in rural areas (MIT Solve, 2024). Parents can hide vouchers and children's profile details (Figures 3.3e, 3.3h).
 
-**Harms:** Expiry frames coins as something to lose, and only paying makes them permanent (Figures 3.3a, 3.3e). Free users run out of quizzes after four per topic, and gaming vouchers are tagged to paid plans, so free-tier children are nudged towards asking their parents to pay (Figures 3.3d, 3.3f). The leaderboard shows names and photos by default (Figures 3.3g, 3.3h), and we found no break reminders. These harms fall mainly on children aged 7 to 12, who are least able to recognise them (Radesky et al., 2022).
+**Harms:** Expiry frames coins as something to lose, and only paying makes them permanent (Figures 3.3a, 3.3e). Free users run out of quizzes after four per topic, and gaming vouchers are tagged to paid plans, nudging free-tier children to ask parents to pay (Figures 3.3d, 3.3f). The leaderboard shows names and photos by default (Figures 3.3g, 3.3h), and we found no break reminders. These harms fall mainly on children aged 7 to 12, who are least able to recognise them (Radesky et al., 2022).
 
-**Verdict:** The greatest overall wellbeing comes from keeping task-based rewards and removing features whose main effect is pressure or upselling: coin expiry linked to paid plans, and public display on the leaderboard by default. This depends on estimates, however. We have no data on how much the rewards improve learning, so a utilitarian could reach a different verdict if the benefits proved larger than the harms we observed.
+**Verdict:** The greatest overall wellbeing comes from keeping task-based rewards and removing features whose main effect is pressure or upselling: coin expiry linked to paid plans, and public display on the leaderboard by default. This depends on estimates, however. We have no data on how much the rewards improve learning, so a utilitarian could reach a different verdict if the benefits outweighed the harms we observed.
 
 ### 4.3 Kantian Deontology
 
 Kantian deontology judges an action by whether its principle, or maxim, respects people as rational agents, regardless of consequences (Kant, 1785/2012).
 
-**Universal law:** Pandai's maxim can be stated as: "Make children's rewards expire unless they return, and offer payment as the only way to keep them." If every learning app followed it, children's study time would be driven by deadlines designed for retention, not by their own reasons for learning, and rewards meant to mark achievement would become reminders of loss. The maxim undermines the free choice it depends on, so it fails this test.
+**Universal law:** Pandai's maxim can be stated as: "Make children's rewards expire unless they return, and offer payment as the only way to keep them." If every learning app followed it, study time would be driven by retention deadlines, not children's own reasons for learning, and rewards that mark achievement would become reminders of loss. The maxim undermines the free choice it depends on, so it fails this test.
 
-**Humanity:** Kant holds that people must be treated as ends in themselves, never merely as means. Coin expiry gives a child a fear of loss, not a reason to learn, and the remedy is a subscription their parents must buy (Figures 3.3a, 3.3e). This uses children's attention as a means to Pandai's retention and revenue goals. Children cannot meaningfully consent to this, and Section 3.1 showed that parental consent is only assumed. Showing children on the leaderboard by default raises the same concern, because they are exposed before anyone has chosen it.
+**Humanity:** Kant holds that people must be treated as ends in themselves, never merely as means. Coin expiry gives a child a fear of loss, not a reason to learn, and the remedy is a subscription their parents must buy (Figures 3.3a, 3.3e). This uses children's attention as a means to Pandai's retention and revenue goals. Children cannot meaningfully consent to this, and Section 3.1 showed that parental consent is only assumed. Default leaderboard display raises the same concern, because children are exposed before anyone has chosen it.
 
-**Verdict:** Making coins expire to push payment is wrong even if it improves learning, so developers should drop it whatever the cost to engagement. Rewards that honestly mark progress are acceptable because they inform the child rather than pressure them. This view is rigid, however: it cannot weigh a feature that is slightly manipulative but greatly beneficial.
+**Verdict:** Making coins expire to push payment is wrong even if it improves learning, so developers should drop it whatever the cost to engagement. Rewards that honestly mark progress are acceptable. This view is rigid, however: it cannot weigh a feature that is slightly manipulative but greatly beneficial.
 
 ### 4.4 Comparison
 
-Both theories reject coin expiry linked to paid plans and accept task-based rewards, so this conclusion is firm. They disagree on the leaderboard and gaming vouchers. A utilitarian could keep both if they produced a net gain in motivation, and Nuijten et al. (2021) found that some comparison motivates preadolescents. A Kantian would accept the leaderboard only if children opt in, and would question vouchers, because studying for game credit does not respect children's capacity to choose for their own reasons.
+Both theories reject coin expiry linked to paid plans and accept task-based rewards, so this conclusion is firm. They disagree on the leaderboard and gaming vouchers. A utilitarian could keep both if they produced a net gain in motivation, and Nuijten et al. (2021) found that some comparison motivates preadolescents. A Kantian would accept the leaderboard only if children opt in, and would question vouchers, because studying for game credit does not respect children's capacity to choose their own reasons.
 
-We find the Kantian view more convincing here, for two reasons. First, most users are primary-school children, so a theory that sets firm limits fits better than one that trades their wellbeing against company growth, which matches Kim and Werbach's (2016) view that gamification is ethical only when it respects autonomy. Second, the utilitarian calculation rests on learning benefits we could not measure, while the pressures are visible in our evidence. Utilitarianism remains useful in showing that these features can change without abandoning gamification. Section 6 builds on both conclusions.
+We find the Kantian view more convincing here, for two reasons. First, most users are primary-school children, so firm limits fit better than trading their wellbeing against company growth, which matches Kim and Werbach's (2016) view that gamification is ethical only when it respects autonomy. Second, the utilitarian calculation rests on learning benefits we could not measure, while the pressures are visible in our evidence. Utilitarianism remains useful in showing that these features can change without abandoning gamification. Section 6 builds on both.
 
 ## 5. Critical Reflection
 
 ### 5.1 What the Code Covers
 
-The SE Code worked best where we had direct evidence from testing. Our linking and "Switch as" tests showed clear breaches of Clauses 1.03 and 3.12 (Section 3.1). The Code also let us credit what Pandai does well: deletion works, and Ask Pbot answered accurately and disclosed that it is an AI (Section 3.2). Where we relied on store labels and the policy, our verdicts were more cautious, because each label may follow its own store's rules (Section 3.4).
+The SE Code worked best where we had direct evidence from testing. Our linking tests showed clear breaches of Clauses 1.03 and 3.12 (Section 3.1), and the Code let us credit working deletion and an accurate, self-disclosing Ask Pbot (Sections 3.1, 3.2). Where we relied on labels and the policy, our verdicts were more cautious (Section 3.4).
 
 ### 5.2 Where the Code Falls Short
 
@@ -350,7 +350,7 @@ The theories helped where the Code gave only partial verdicts, and they sometime
 
 ### 5.4 Professional Responsibility and Limits
 
-This review changed our view of what an engineer owes. Checking clauses is not enough when the Code is silent or the decision lies with management, and legal compliance, such as Pandai's reference to the Personal Data Protection Act 2010, does not settle the ethical question (Section 3.1). Engineers who build countdowns, PIN linking and chatbots for children should ask whom each feature affects, and should raise and record their concerns. Pandai is also not unusual: studies find similar consent and disclosure gaps across many apps (Reyes et al., 2018; Khatun et al., 2026), so app stores and regulators share responsibility.
+This review changed our view of what an engineer owes. Checking clauses is not enough when the Code is silent or the decision lies with management, and legal compliance, such as Pandai's reference to the Personal Data Protection Act 2010, does not settle the ethical question (Section 3.1). Engineers who build countdowns, PIN linking and chatbots for children should ask whom each feature affects, and raise and record their concerns. Pandai is not unusual: studies find similar consent and disclosure gaps across many apps (Reyes et al., 2018; Khatun et al., 2026), so app stores and regulators share responsibility.
 
 Our findings have limits. We tested with our own accounts, captured the labels and policy at one point in time, and could not see Pandai's internal decisions or data flows. We did not test cancelling Premium, other apps, or whether Pandai explains its quiz recommendations, and Pandai's support site could not be loaded. Our verdicts therefore reflect what users can observe, not what Pandai intended.
 
