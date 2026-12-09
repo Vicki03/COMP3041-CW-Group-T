@@ -56,20 +56,18 @@ are affected by every issue we identified. They register with only a name,
 username and password, with no parent step, and are then asked for a home 
 address in exchange for gifts and rewards, although this step can be skipped 
 (Figure 3.1a). They also chat with Ask Pbot, which could not explain how 
-conversations are stored [Fig: pbot]. Their routines are shaped by 
-gamification: coins expire within 36 hours unless a quiz is submitted, national 
-leaderboards display their names and photos, and rewards include gaming 
-credits [Fig: coins], [Fig: leaderboard], [Fig: vouchers]. Such mechanics risk 
+conversations are stored (Figure 3.2d). Their routines are shaped by 
+gamification: coins expire within 36 hours unless a quiz is submitted (Figure 3.3a), national leaderboards display their names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk 
 shifting motivation from learning towards compulsive engagement (Radesky et al., 
 2022).
 
 **Registered parents (Issues 1, 3 and 4).** Parents link to a child using only 
 a six-digit PIN, with no proof of guardianship, and can then switch into the 
 child's account without the child being notified (Figures 3.1b, 3.1d). The 
-coin-expiry prompt directs them towards a Premium subscription [Fig: coins]. 
+coin-expiry prompt directs them towards a Premium subscription (Figure 3.3a). 
 They also face contradictory disclosures: Google Play states that no data is 
 shared with third parties, while the App Store lists data used to track users 
-across other companies' apps [Fig: labels]. This prevents an informed choice 
+across other companies' apps (Figures 3.4a, 3.4b). This prevents an informed choice 
 about their child's data (Arkalakis et al., 2024).
 
 **Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company 
@@ -82,7 +80,7 @@ deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
 **Business partners (Issues 2–4).** The Ministry of Education has worked with 
 Pandai to introduce its AI tools in schools (500 Global, 2025), lending the app 
 public credibility and sharing responsibility for its data practices. Reward 
-partners reach young users through gaming vouchers [Fig: vouchers]. The privacy 
+partners reach young users through gaming vouchers (Figure 3.3f). The privacy 
 policy also permits sharing data with unnamed third parties for 
 "personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020), 
 so families cannot tell which companies receive their children's data.
@@ -107,7 +105,7 @@ app (Figure 3.1h), which an unregistered guardian may not know exists.
 **Schools and non-using teachers (Issues 2 and 4).** As Pandai's work with the 
 Ministry brings it into classrooms (500 Global, 2025), schools and teachers who 
 never use the app may still be expected to recommend it. Yet Ask Pbot could not 
-explain how chats are stored [Fig: pbot], and the privacy policy, unchanged 
+explain how chats are stored (Figure 3.2d), and the privacy policy, unchanged 
 since 2020, never mentions AI (Figure 3.1c). Schools may therefore be 
 encouraging a tool whose handling of pupils' data they cannot explain to parents.
 
