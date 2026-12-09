@@ -304,148 +304,57 @@ Pandai Education Sdn Bhd, 2020).
 
 ## 4. Ethical Theories
 
-Section 3.3 judged that Pandai's coin system only partly meets Clause 1.02, but 
-the Code does not say how to weigh learning benefits against commercial pressure 
-on children. We therefore apply utilitarianism and Kantian deontology to this 
-dilemma.
+Section 3.3 judged that Pandai's coin system partly meets Clauses 1.02 and 1.03, but the Code cannot say which should win. Clause 1.02 asks engineers to balance employers' and users' interests with the public good, yet gives no method for weighing learning benefits against commercial pressure. The Code is also silent on children as a distinct vulnerable group, and decisions such as tying coin permanence to Premium sit with management, not individual engineers. We therefore apply utilitarianism and Kantian deontology to this dilemma.
 
 ### 4.1 The Dilemma
 
-Pandai's rewards are earned through learning tasks, but coins expire after 36 
-hours unless a quiz is submitted, and only a paid plan stops them expiring 
-(Figures 3.3a, 3.3e). Daily Coin Quest tasks, a four-quiz cap for free users and 
-a public leaderboard add further reasons to return and to pay (Figures 3.3b, 
-3.3d, 3.3g). The dilemma for Pandai's developers is: should they keep 
-loss-framed, subscription-linked rewards that may increase children's practice, 
-when these rewards also serve the company's aim of raising daily use 
-(Pathak, 2022)?
+Pandai's rewards are earned through learning tasks, but coins expire after 36 hours unless a quiz is submitted, and only a paid plan stops this (Figures 3.3a, 3.3e). Coin Quest tasks, a four-quiz cap for free users and a public leaderboard add reasons to return and to pay (Figures 3.3b, 3.3d, 3.3g). The dilemma for Pandai's developers is: should they keep loss-framed, subscription-linked rewards that may increase practice, when these also serve the company's aim of raising daily use (Pathak, 2022)?
 
 ### 4.2 Utilitarianism
 
-Utilitarianism judges an action by its consequences: the right choice produces 
-the greatest overall wellbeing for everyone affected (Mill, 1863).
+Utilitarianism judges an action by its consequences: the right choice produces the greatest overall wellbeing for everyone affected (Mill, 1863).
 
-**Benefits:** Since coins are earned by completing quizzes, the rewards 
-encourage regular practice, and daily tasks give children a routine. 
-Subscription revenue keeps a free tier available to families who cannot pay, 
-which matters when around a quarter of users live in rural areas (MIT Solve, 2024). Parents can hide vouchers and children's profile details can be hidden 
-(Figures 3.3e, 3.3h), which reduces some harms.
+**Benefits:** Coins are earned by completing quizzes, so rewards encourage regular practice. Subscription revenue keeps a free tier available to families who cannot pay, which matters when around a quarter of users live in rural areas (MIT Solve, 2024). Parents can hide vouchers and children's profile details (Figures 3.3e, 3.3h).
 
-**Harms:** Expiry frames coins as something the child will lose, and the only 
-permanent fix is to pay (Figures 3.3a, 3.3e). Free users run out of quizzes 
-after four per topic (Figure 3.3d), and gaming vouchers are tagged to paid plans 
-(Figure 3.3f), so free-tier children are nudged towards asking their parents to 
-pay. The leaderboard shows names and photos by default (Figures 3.3g, 3.3h), and 
-we found no break reminders. These harms fall mainly on children aged 7 to 12, 
-who are the least able to recognise them (Radesky et al., 2022).
+**Harms:** Expiry frames coins as something to lose, and only paying makes them permanent (Figures 3.3a, 3.3e). Free users run out of quizzes after four per topic, and gaming vouchers are tagged to paid plans, so free-tier children are nudged towards asking their parents to pay (Figures 3.3d, 3.3f). The leaderboard shows names and photos by default (Figures 3.3g, 3.3h), and we found no break reminders. These harms fall mainly on children aged 7 to 12, who are least able to recognise them (Radesky et al., 2022).
 
-**Verdict:** Removing gamification altogether would lose its benefits and could 
-reduce practice. The greatest overall wellbeing comes from keeping task-based 
-rewards while removing the features whose main effect is pressure or upselling: 
-coin expiry linked to paid plans, and public display on the leaderboard by 
-default. This answer depends on estimates, however. We have no data on how much 
-Pandai's rewards improve learning, so a utilitarian could reach a different 
-verdict if the benefits proved larger than the harms we observed.
+**Verdict:** The greatest overall wellbeing comes from keeping task-based rewards and removing features whose main effect is pressure or upselling: coin expiry linked to paid plans, and public display on the leaderboard by default. This depends on estimates, however. We have no data on how much the rewards improve learning, so a utilitarian could reach a different verdict if the benefits proved larger than the harms we observed.
 
 ### 4.3 Kantian Deontology
 
-Kantian deontology judges an action by whether its principle, or maxim, respects 
-people as rational agents, regardless of its consequences (Kant, 1785/2012).
+Kantian deontology judges an action by whether its principle, or maxim, respects people as rational agents, regardless of consequences (Kant, 1785/2012).
 
-**Universal law:** Pandai's maxim can be stated as: "Make children's rewards 
-expire unless they return, and offer payment as the only way to keep them." If 
-every learning app followed this maxim, children's study time would be driven by 
-deadlines designed for retention rather than by their own reasons for learning, 
-and rewards meant to mark achievement would become reminders of loss. The maxim 
-undermines the free choice it depends on, so it fails this test.
+**Universal law:** Pandai's maxim can be stated as: "Make children's rewards expire unless they return, and offer payment as the only way to keep them." If every learning app followed it, children's study time would be driven by deadlines designed for retention, not by their own reasons for learning, and rewards meant to mark achievement would become reminders of loss. The maxim undermines the free choice it depends on, so it fails this test.
 
-**Humanity:** Kant holds that people must be treated as ends in themselves, 
-never merely as means to others' goals. Coin expiry does not give a child a reason to learn. 
-It gives them a fear of losing something, and the solution offered is a subscription their 
-parents must buy (Figures 3.3a, 3.3e). This uses children's attention as a means 
-to Pandai's retention and revenue goals. Children cannot meaningfully consent to 
-this, and Section 3.1 showed that parental consent is only assumed. Showing 
-children on the leaderboard by default raises the same concern, because they 
-are exposed before anyone has chosen it.
+**Humanity:** Kant holds that people must be treated as ends in themselves, never merely as means. Coin expiry gives a child a fear of loss, not a reason to learn, and the remedy is a subscription their parents must buy (Figures 3.3a, 3.3e). This uses children's attention as a means to Pandai's retention and revenue goals. Children cannot meaningfully consent to this, and Section 3.1 showed that parental consent is only assumed. Showing children on the leaderboard by default raises the same concern, because they are exposed before anyone has chosen it.
 
-**Verdict:** Making coins expire to push payment is wrong even if it improves learning, 
-so Pandai's developers should drop it, whatever the cost to engagement. 
-Rewards that honestly mark progress, such as coins for completing quizzes, 
-are acceptable because they inform the child rather than pressure them. 
-This view is rigid, however: it offers no way to weigh a feature that is 
-slightly manipulative but greatly beneficial.
+**Verdict:** Making coins expire to push payment is wrong even if it improves learning, so developers should drop it whatever the cost to engagement. Rewards that honestly mark progress are acceptable because they inform the child rather than pressure them. This view is rigid, however: it cannot weigh a feature that is slightly manipulative but greatly beneficial.
 
 ### 4.4 Comparison
 
-Both theories reject coin expiry linked to paid plans, and both accept task-based rewards, 
-so this conclusion is firm. They disagree on the leaderboard and gaming vouchers. 
-A utilitarian could keep both if they produced a net gain in motivation, and 
-Nuijten et al. (2021) found that some comparison does motivate preadolescents. 
-A Kantian would accept the leaderboard only if children opt in. 
-They would also question vouchers, because studying for game credit rather than 
-learning does not respect children's capacity to choose for their own reasons.
+Both theories reject coin expiry linked to paid plans and accept task-based rewards, so this conclusion is firm. They disagree on the leaderboard and gaming vouchers. A utilitarian could keep both if they produced a net gain in motivation, and Nuijten et al. (2021) found that some comparison motivates preadolescents. A Kantian would accept the leaderboard only if children opt in, and would question vouchers, because studying for game credit does not respect children's capacity to choose for their own reasons.
 
-We find the Kantian view more convincing here, for two reasons. First, most 
-users are primary-school children, so a theory that sets firm limits fits 
-better than one that trades their wellbeing against company growth. This 
-matches Kim and Werbach's (2016) view that gamification is ethical only when it 
-respects users' autonomy. Second, the utilitarian calculation rests on learning 
-benefits we could not measure, while the pressures are visible in our evidence. 
-Utilitarianism remains useful, however, in showing that these features can be 
-changed without abandoning gamification. Section 6 builds on both conclusions.
+We find the Kantian view more convincing here, for two reasons. First, most users are primary-school children, so a theory that sets firm limits fits better than one that trades their wellbeing against company growth, which matches Kim and Werbach's (2016) view that gamification is ethical only when it respects autonomy. Second, the utilitarian calculation rests on learning benefits we could not measure, while the pressures are visible in our evidence. Utilitarianism remains useful in showing that these features can change without abandoning gamification. Section 6 builds on both conclusions.
 
 ## 5. Critical Reflection
 
 ### 5.1 What the Code Covers
 
-The SE Code worked best where we had direct evidence from testing. Our linking 
-and "Switch as" tests showed clear breaches of Clauses 1.03 and 3.12 
-(Section 3.1). The Code also let us credit what Pandai does well: account 
-deletion works, and Ask Pbot answered accurately and disclosed that it is an AI 
-(Section 3.2). Where we relied on store labels and the privacy policy, our 
-verdicts were more cautious, because each label may follow its own store's 
-rules (Section 3.4).
+The SE Code worked best where we had direct evidence from testing. Our linking and "Switch as" tests showed clear breaches of Clauses 1.03 and 3.12 (Section 3.1). The Code also let us credit what Pandai does well: deletion works, and Ask Pbot answered accurately and disclosed that it is an AI (Section 3.2). Where we relied on store labels and the policy, our verdicts were more cautious, because each label may follow its own store's rules (Section 3.4).
 
 ### 5.2 Where the Code Falls Short
 
-We found three limits. First, Clause 1.03 asks engineers to hold a 
-"well-founded belief" that software does not diminish privacy or quality of 
-life. As outsiders, we could not prove that Pandai's rewards harm children; we 
-could only show reasons to doubt that belief (Section 3.3). Second, the Code is 
-written for individual engineers, but many problems we found, such as tying coin 
-permanence to Premium, are business decisions. We could not see whether any 
-developer raised concerns under Clause 2.07, so we could not judge it. Third, 
-the Code does not say what to do when protecting a child conflicts with their 
-privacy. A parent reading a child's Ask Pbot chats may keep them safe, but it 
-also removes the child's privacy, and Clauses 1.03 and 3.12 give no way to weigh 
-the two (Sections 3.1, 3.2).
+We found three limits. First, Clause 1.03 asks for a "well-founded belief" that software does not diminish privacy or quality of life. As outsiders, we could not prove that Pandai's rewards harm children, only show reasons to doubt that belief (Section 3.3). Second, the Code is written for individual engineers, but many problems we found, such as tying coin permanence to Premium, are business decisions, and we could not see whether any developer raised concerns under Clause 2.07. Third, the Code does not say what to do when protecting a child conflicts with their privacy. A parent reading a child's Ask Pbot chats may keep them safe but removes their privacy, and Clauses 1.03 and 3.12 give no way to weigh the two (Sections 3.1, 3.2).
 
 ### 5.3 What the Theories Add
 
-The theories helped where the Code could give only partial verdicts. Kantian 
-deontology made us view Issue 3 from the child's side: using a child's fear of 
-losing coins to sell subscriptions treats the child as a means to an end. 
-Utilitarianism made us take the benefits seriously, such as the free tier and 
-regular practice, but it also showed how little we could measure, since research 
-on rewards and leaderboards for children is mixed (Almo et al., 2024; Nuijten 
-et al., 2021). Overall, the Code and Kantian deontology agreed on what must be 
-protected, while utilitarianism made that protection depend on outcomes we 
-could not observe.
+The theories helped where the Code gave only partial verdicts, and they sometimes pulled against it. The Code judged Pandai's coin system partly compliant, whereas Kantian deontology judged coin expiry wrong outright because it treats the child as a means to an end. Utilitarianism made us take the benefits seriously, such as the free tier and regular practice, but showed how little we could measure, since research on rewards and leaderboards for children is mixed (Almo et al., 2024; Nuijten et al., 2021). Overall, the Code and Kantian deontology agreed on what must be protected, while utilitarianism made that protection depend on outcomes we could not observe.
 
 ### 5.4 Professional Responsibility and Limits
 
-This review changed our view of what an engineer owes. Checking clauses is not 
-enough when the Code is silent or the decision lies with management, and legal 
-compliance, such as Pandai's reference to the Personal Data Protection Act 2010, 
-does not settle the ethical question (Section 3.1). Engineers who build 
-countdowns, PIN linking and chatbots for children should ask whom each feature 
-affects, and should raise and record their concerns. Pandai is also not unusual: 
-studies find similar consent and disclosure gaps across many apps (Reyes et al., 
-2018; Khatun et al., 2026), so app stores and regulators share responsibility. 
-Finally, our findings have limits. We tested with our own accounts, captured the 
-labels and policy at one point in time, and could not see Pandai's internal 
-decisions or data flows. Our verdicts therefore reflect what users can observe, 
-not what Pandai intended.
+This review changed our view of what an engineer owes. Checking clauses is not enough when the Code is silent or the decision lies with management, and legal compliance, such as Pandai's reference to the Personal Data Protection Act 2010, does not settle the ethical question (Section 3.1). Engineers who build countdowns, PIN linking and chatbots for children should ask whom each feature affects, and should raise and record their concerns. Pandai is also not unusual: studies find similar consent and disclosure gaps across many apps (Reyes et al., 2018; Khatun et al., 2026), so app stores and regulators share responsibility.
+
+Our findings have limits. We tested with our own accounts, captured the labels and policy at one point in time, and could not see Pandai's internal decisions or data flows. We did not test cancelling Premium, other apps, or whether Pandai explains its quiz recommendations, and Pandai's support site could not be loaded. Our verdicts therefore reflect what users can observe, not what Pandai intended.
 
 ## 6. Recommendations
 
