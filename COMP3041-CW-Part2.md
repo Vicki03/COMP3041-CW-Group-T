@@ -72,7 +72,7 @@ Indirect stakeholders never use Pandai themselves but are still affected by how 
 
 **Claim:** Pandai breaks Clauses 1.03 and 3.12 of the SE Code (ACM/IEEE-CS, 1999) in how it obtains consent for children's data and controls access to their accounts. It partly meets Clause 1.06, because account deletion works but is not explained.
 
-**Evidence:** Pandai enforces an age range of 6 to 18, so it knows every student is a minor. Yet consent is implied by registration alone (Figure 3.1a).
+**Evidence:** Pandai enforces an age range of 6 to 18, so it knows every student is a minor, yet consent is implied by registration alone (Figure 3.1a).
 
 <p align="left">
   <img src="evidence/3-1a-signup.png" alt="Student sign-up screens" width="750">
@@ -88,7 +88,7 @@ Parent linking is optional and needs only the child's six-digit PIN, after which
 
 *Figure 3.1b. Parent account screens, showing a child added using only a six-digit PIN (left), confirmation of the link (middle) and a dashboard with "Switch as" access to the child's account (right).*
 
-The privacy policy deems data about minors to be given "with the consent of the minor's legal guardian", and says this consent "is deemed to be provided by your registration". It is still dated 7 October 2020, before the AI features were added (Pandai Education Sdn Bhd, 2020; Figure 3.1c). The Terms of Service require users to be "over the age of thirteen (13) years old" and say a parent or guardian "must consent" for older minors (Pandai Education Sdn Bhd, 2023). The app accepts children from 6, so the Terms do not address its youngest users.
+The privacy policy deems data about minors to be given "with the consent of the minor's legal guardian", and treats registration as that consent. It is still dated 7 October 2020, before the AI features were added (Pandai Education Sdn Bhd, 2020; Figure 3.1c). The Terms of Service require users to be "over the age of thirteen (13) years old" and a parent or guardian to consent for older minors (Pandai Education Sdn Bhd, 2023), yet the app accepts children from 6.
 
 <p align="left">
   <img src="evidence/3-1c-policy.png" alt="Pandai privacy policy" width="300">
@@ -96,7 +96,7 @@ The privacy policy deems data about minors to be given "with the consent of the 
 
 *Figure 3.1c. Pandai's privacy policy, effective 7 October 2020.*
 
-Our follow-up tests produced five new findings. First, when a parent linked, the student received no notification and could not see which adults were linked. The only notice is a general statement that parents and teachers can view progress (Figure 3.1d).
+Our follow-up tests produced five new findings. First, when a parent linked, the student received no notification and could not see which adults were linked, being told only that parents and teachers can view progress (Figure 3.1d).
 
 <p align="left">
   <img src="evidence/3-1d-link-parent.png" alt="Parent enters child's PIN" width="230">
@@ -114,7 +114,7 @@ Second, only the parent can remove a link (Figure 3.1e).
 
 *Figure 3.1e. Only the parent can remove a link, through the "Remove Child" option (left), a confirmation (middle) and the child removed (right).*
 
-Third, a second, unrelated parent linked to the same student with the same PIN, so any number of adults can connect to one child (Figure 3.1f).
+Third, a second, unrelated parent linked with the same PIN, so any number of adults can connect to one child (Figure 3.1f).
 
 <p align="left">
   <img src="evidence/3-1f-second-parent.png" alt="Second parent links to same child" width="500">
@@ -122,7 +122,7 @@ Third, a second, unrelated parent linked to the same student with the same PIN, 
 
 *Figure 3.1f. A second, unrelated parent account (John2 Doe) linking to the same student using the same PIN.*
 
-Fourth, "Switch as" opened the student's own dashboard, and the parent could open the child's Ask Pbot history (Figure 3.1g).
+Fourth, "Switch as" opened the student's own dashboard, including their Ask Pbot history (Figure 3.1g).
 
 <p align="left">
   <img src="evidence/3-1g-switch-as-child.png" alt="Parent switched into child's account" width="500">
@@ -130,7 +130,7 @@ Fourth, "Switch as" opened the student's own dashboard, and the parent could ope
 
 *Figure 3.1g. After "Switch as Jane", the child's dashboard (left) and the child's Ask Pbot chat history, visible to the parent (right).*
 
-Fifth, both account types can be deleted in the app, through Manage Account → "Delete My Account". The deleted account could no longer sign in, and the student disappeared from the parent's dashboard (Figure 3.1h). However, the confirmation does not state which data is deleted, such as quiz results or Ask Pbot chats. The privacy policy promises that users can "update, manage, export, and delete" their information but does not say how (Pandai Education Sdn Bhd, 2020).
+Fifth, both account types can be deleted in the app through Manage Account → "Delete My Account", after which sign-in fails and the student disappears from the parent's dashboard (Figure 3.1h). However, the confirmation does not state which data is deleted, and the policy promises that users can "update, manage, export, and delete" their information without saying how (Pandai Education Sdn Bhd, 2020).
 
 <p align="left">
   <img src="evidence/3-1h-delete-parent.png" alt="Parent account deletion" width="600">
@@ -141,13 +141,13 @@ Fifth, both account types can be deleted in the app, through Manage Account → 
 
 *Figure 3.1h. Account deletion, showing a parent account deleted and no longer able to sign in (top) and the same option on the student account (bottom).*
 
-**Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Deeming a guardian to have consented through a child's registration means data from known minors is collected without adult involvement. This matches the pattern Reyes et al. (2018) found across child-directed apps, so Pandai breaks Clause 1.03. Clause 3.12 requires software that respects the privacy of those it affects. Any adult holding the PIN can link to a child and read their Ask Pbot history, while the child is not told and cannot see or remove them. This contradicts the policy's promise to put users "in control" (Pandai Education Sdn Bhd, 2020), so Pandai breaks Clause 3.12. Clause 1.06 requires honesty about software. Pandai partly meets it: deletion works as promised, but neither the confirmation nor the policy explains what is removed, so users cannot check the promise is fully kept.
+**Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Deeming consent from a child's registration means data from known minors is collected without adult involvement, matching the pattern Reyes et al. (2018) found across child-directed apps. Pandai therefore breaks Clause 1.03. Clause 3.12 requires software that respects the privacy of those it affects. Any adult holding the PIN can link to a child and read their Ask Pbot history, while the child is not told and cannot see or remove them. This contradicts the policy's promise to put users "in control" (Pandai Education Sdn Bhd, 2020), so Pandai breaks Clause 3.12. Clause 1.06 requires honesty about software. Pandai partly meets it: deletion works as promised, but neither the confirmation nor the policy explains what is removed.
 
-**Counterpoint:** Pandai could argue that it minimises data at sign-up, that the address request can be skipped, that parental oversight protects children, and that its policy cites Malaysia's Personal Data Protection Act 2010. Oversight by a genuine parent is legitimate, but the system cannot tell a parent from any other adult with the PIN. Even if lawful, children understand commercial uses of their data poorly and cannot reliably consent for themselves (Livingstone et al., 2019). Legal compliance does not remove the responsibility the SE Code places on engineers.
+**Counterpoint:** Pandai could argue that it minimises data at sign-up, that the address request can be skipped, that parental oversight protects children, and that its policy cites Malaysia's Personal Data Protection Act 2010. Oversight by a genuine parent is legitimate, but the system cannot tell a parent from any other adult with the PIN. Even if lawful, children understand commercial uses of their data poorly and cannot reliably consent for themselves (Livingstone et al., 2019), so legal compliance does not remove the engineer's ethical responsibility.
 
 ### 3.2 Issue 2: Ask Pbot Transparency
 
-**Claim:** Pandai's AI chatbot, Ask Pbot, breaks Clause 1.03 and partly meets Clauses 1.04 and 1.06 of the SE Code (ACM/IEEE-CS, 1999). It answers accurately and discloses that it is an AI, but neither it nor Pandai's support can tell children who can see their chats.
+**Claim:** Pandai's AI chatbot, Ask Pbot, breaks Clause 1.03 and partly meets Clauses 1.04 and 1.06 of the SE Code (ACM/IEEE-CS, 1999). It answers accurately and discloses that it is an AI, but neither it nor Pandai's support can say who can see children's chats.
 
 **Evidence:** In Part 1, Pbot introduced itself as an AI study buddy, could not explain how chats are stored, and answered off-topic questions, including offering to do homework and recommending a film (Figure 3.2a).
 
@@ -173,7 +173,7 @@ Second, Pbot confirmed it is an AI but could not name its model or provider (Fig
 
 *Figure 3.2c. Pbot states it is an AI (left) but cannot identify its model or provider (right).*
 
-Third, when asked whether parents or teachers can read chats, Pbot said Pandai may store or process them but could not confirm who has access, suggesting parents may see only some learning activity. Pandai's support chatbot gave the same non-answer (Figure 3.2d). Yet any linked adult can open the child's full Ask Pbot history (Figure 3.1g).
+Third, when asked whether parents or teachers can read chats, Pbot said Pandai may store or process them but could not confirm who has access, suggesting parents see only some learning activity. Pandai's support chatbot gave the same non-answer (Figure 3.2d). Yet any linked adult can open the full history (Figure 3.1g).
 
 <p align="left">
   <img src="evidence/3-2d-chat-privacy.png" alt="Chat privacy answers" width="650">
@@ -190,9 +190,9 @@ Fourth, Pbot warned against sharing a home address and phone number, and student
 
 *Figures 3.2e (left) and 3.2f (right). Pbot warns against sharing personal details, and chats can be renamed or deleted.*
 
-**Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Children are invited to ask anything, yet any adult holding their PIN can read their chats, and the privacy policy, unchanged since 2020, never mentions AI or chat data (Figure 3.1c). Pandai therefore breaks Clause 1.03. Clause 1.04 requires disclosing potential dangers. Pbot partly meets this by cautioning about personal details and noting it may make mistakes, but it never warns children that others can read their chats. Clause 1.06 requires honesty. Pbot is honest that it is an AI, but its suggestion that parents see only some learning activity understates what they can access, so Pandai partly meets this clause. This falls short of UNICEF's (2021) call for AI used by children to be transparent about how their data is used.
+**Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Children are invited to ask anything, yet any adult holding their PIN can read their chats, and the policy never mentions AI or chat data (Figure 3.1c). Pandai therefore breaks Clause 1.03. Clause 1.04 requires disclosing potential dangers. Pbot partly meets this by cautioning about personal details, but never warns children that others can read their chats. Clause 1.06 requires honesty. Pbot is honest that it is an AI, but its suggestion that parents see only some learning activity understates what they can access, so Pandai partly meets this clause. This falls short of UNICEF's (2021) call for AI used by children to be transparent about how their data is used.
 
-**Counterpoint:** Pandai could argue that Pbot is accurate, discloses that it is an AI, discourages sharing personal details and lets students delete chats. These are genuine safeguards, but they protect children from the AI's mistakes, not from the adults who can read their conversations. When neither Pbot nor Pandai's support can explain who sees a chat, the child cannot make an informed choice about what to share (Holmes et al., 2022).
+**Counterpoint:** Pandai could argue that Pbot is accurate, discloses that it is an AI, discourages sharing personal details and lets students delete chats. These are genuine safeguards, but they protect children from the AI's mistakes, not from the adults who can read their conversations. When neither Pbot nor Pandai's support can say who sees a chat, children cannot make an informed choice about what to share (Holmes et al., 2022).
 
 ### 3.3 Issue 3: Behaviour Shaping
 
@@ -260,9 +260,9 @@ Sixth, the monthly leaderboard shows children's names, photos and scores (Figure
 
 *Figure 3.3h. Child privacy settings from the parent account, with Name and Profile picture manually unselected.*
 
-Pandai gives little public justification. In the pages we reviewed, coin expiry and vouchers are not explained. Its blog says leaderboards "keep learning engaging rather than a chore" and that "parental controls help keep screen time in check" (Pandai Education Sdn Bhd, 2026), without saying what those controls are.
+Pandai gives little public justification. In the pages we reviewed, it does not explain coin expiry or vouchers. Its blog says leaderboards "keep learning engaging rather than a chore" and that "parental controls help keep screen time in check" (Pandai Education Sdn Bhd, 2026), without saying what those controls are.
 
-**Reasoning:** Clause 1.03 requires a well-founded belief that software does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps, and its only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Daily tasks and the quiz cap add reasons to return and to pay, matching the CEO's usage target. Gamification is ethical only when it respects autonomy (Kim & Werbach, 2016), yet children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022). The leaderboard engages the privacy limb of Clause 1.03, although the hide settings mitigate it, and the evidence on leaderboards for children is mixed (Almo et al., 2024; Nuijten et al., 2021). Pandai therefore partly meets Clause 1.03.
+**Reasoning:** Clause 1.03 requires a well-founded belief that software does not diminish quality of life or privacy. We cannot show that these features harm children, but the design gives reasons to doubt that belief. Coin expiry resembles the time pressure Radesky et al. (2022) found in children's apps, and its only permanent fix is a subscription, which fits Gray et al.'s (2018) account of design that steers users towards business goals. Gamification is ethical only when it respects autonomy (Kim & Werbach, 2016), yet children aged 7 to 12 are less able to recognise manipulative design (Radesky et al., 2022). The leaderboard engages the privacy limb of Clause 1.03, although the hide settings mitigate it, and the evidence on leaderboards for children is mixed (Almo et al., 2024; Nuijten et al., 2021). Pandai therefore partly meets Clause 1.03.
 
 Clause 1.02 requires engineers to balance employers' and users' interests with the public good. Pandai partly meets this through task-based rewards and the parent voucher setting, but loss framing and the usage target tilt the balance towards commercial interests. This falls short of the Children's Code of the Information Commissioner's Office [ICO] (2020), which expects services to act in children's best interests.
 
