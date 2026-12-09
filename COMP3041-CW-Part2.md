@@ -17,7 +17,7 @@
 
 Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that offers curriculum-aligned quizzes, live tuition, an AI study assistant (Ask Pbot) and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, n.d.-a). It follows a freemium model: a basic version is free, while full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
 
-Its audience is overwhelmingly young. Three-quarters of its users are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users.
+Its users are overwhelmingly young: three-quarters are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users.
 
 Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025). It is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). And its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022), so it has a commercial interest in children's time. This warrants a careful ethical review.
 
@@ -44,7 +44,7 @@ set out which features affect them, how, and the evidence.
 
 ### 2.1 Direct Stakeholders
 
-**Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users. They register with only a name, username and password, then are asked for a home address (Figure 3.1a). Ask Pbot could not explain how their chats are stored (Figure 3.2d). Coins expire within 36 hours (Figure 3.3a), leaderboards show names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk shifting motivation from learning towards compulsive engagement (Radesky et al., 2022).
+**Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users. They register with only a name, username and password, then are asked for a home address (Figure 3.1a). Ask Pbot could not explain how their chats are stored (Figure 3.2d). Coins expire within 36 hours (Figure 3.3a), leaderboards show names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk shifting motivation towards compulsive engagement (Radesky et al., 2022).
 
 **Registered parents (Issues 1, 3 and 4).** Parents link to a child with only a six-digit PIN and can switch into the child's account without the child being notified (Figures 3.1b, 3.1d). The coin-expiry prompt steers them towards Premium (Figure 3.3a). Contradictory store labels (Figures 3.4a, 3.4b) prevent an informed choice about their child's data (Arkalakis et al., 2024).
 
@@ -233,7 +233,7 @@ Third, free users get only four quizzes per topic, while Premium (RM96 a month; 
 Fourth, parents can hide each eVoucher, but coins earned on Premium never expire, so only paying stops expiry (Figure 3.3e). We found no way to remove a child from the leaderboard and no break reminder in about 30 minutes of use.
 
 <p align="left">
-  <img src="evidence/3-3e-evoucher-settings.png" alt="Evoucher" width="200">
+  <img src="evidence/3-3e-evoucher-settings.png" alt="eVoucher settings" width="200">
 </p>
 
 *Figure 3.3e. Parent eVoucher settings.*
@@ -335,7 +335,7 @@ We find the Kantian view more convincing here. First, most users are primary-sch
 
 ### 5.1 What the Code Covers
 
-The SE Code worked best where we had direct evidence: our linking tests showed clear breaches of Clauses 1.03 and 3.12 (Section 3.1). Where we relied on labels and the policy, our verdicts were more cautious (Section 3.4).
+The SE Code worked best where we had direct evidence: our linking tests showed that Pandai clearly breaks Clauses 1.03 and 3.12 (Section 3.1). Where we relied on labels and the policy, our verdicts were more cautious (Section 3.4).
 
 ### 5.2 Where the Code Falls Short
 
