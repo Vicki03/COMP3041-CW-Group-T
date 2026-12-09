@@ -17,11 +17,11 @@
 
 Pandai is a Malaysian learning app, developed by Pandai Education Sdn Bhd, that offers curriculum-aligned quizzes, live tuition, an AI study assistant (Ask Pbot) and gamified rewards to students from Year 1 to Form 5 (Pandai Education Sdn Bhd, n.d.-a). It follows a freemium model: a basic version is free, while full access requires a monthly Premium subscription (Pandai Education Sdn Bhd, n.d.-b).
 
-Its users are overwhelmingly young: three-quarters are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users.
+Its users are overwhelmingly young, as three-quarters are primary students aged 7 to 12, and around a quarter live in rural areas (MIT Solve, 2024). Parents and teachers are secondary users.
 
-Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025). It is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). And its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022), so it has a commercial interest in children's time. This warrants a careful ethical review.
+Pandai matters in Malaysia for three reasons. It operates at scale, with over one million users (BFM 89.9, 2025), and it is expanding into public education, partnering with the Ministry of Education to introduce its AI tools in schools (500 Global, 2025). Morever, its CEO has stated an aim to raise daily use from 57 to 90 minutes (Pathak, 2022), so it has a commercial interest in children's time. Hence, this warrants a careful ethical review.
 
-In Part 1, we identified four issues: children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, judges each issue against the Software Engineering Code of Ethics (SE Code; ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
+In Part 1, we identified four issues, which are children's data and consent, AI chatbot transparency, behaviour shaping through rewards, and inconsistent privacy disclosures. This report extends that work with new first-hand evidence, judges each issue against the Software Engineering Code of Ethics (SE Code; ACM/IEEE-CS, 1999), and applies Kantian deontology and utilitarianism where the Code falls short.
 
 ## 2. Stakeholders
 
@@ -30,13 +30,13 @@ set out which features affect them, how, and the evidence.
 
 ### 2.1 Direct Stakeholders
 
-**Students (Issues 1–4).** Students aged 6 to 18 are Pandai's primary users. They register with only a name, username and password, then are asked for a home address (Figure 3.1a). Ask Pbot could not explain how their chats are stored (Figure 3.2d). Coins expire within 36 hours (Figure 3.3a), leaderboards show names and photos by default (Figures 3.3g, 3.3h), and rewards include gaming credits (Figure 3.3f). Such mechanics risk shifting motivation towards compulsive engagement (Radesky et al., 2022).
+**Students (Issues 1–4):** Students from Year 1 to Form 5 (aged about 7 to 17) are Pandai's primary users, although sign-up accepts ages 6 to 18 (Figure 3.1a). Under Issue 1, they register with only a name, username and password, and are then asked for a home address (Figure 3.1a). Under Issue 2, they chat with Ask Pbot, which could not explain how those chats are stored (Figure 3.2d). Under Issue 3, their coins expire within 36 hours, leaderboards show their names and photos by default, and rewards include gaming credits (Figures 3.3a, 3.3f–3.3h), mechanics that risk shifting motivation towards compulsive engagement (Radesky et al., 2022). Under Issue 4, their data may be used for tracking across other companies' apps, as the App Store label declares (Figure 3.4b).
 
-**Registered parents (Issues 1, 3 and 4).** Parents link to a child with only a six-digit PIN and can switch into the child's account without the child being notified (Figures 3.1b, 3.1d). The coin-expiry prompt steers them towards Premium (Figure 3.3a). Contradictory store labels (Figures 3.4a, 3.4b) prevent an informed choice about their child's data (Arkalakis et al., 2024).
+**Registered parents (Issues 1, 3 and 4):** Under Issue 1, parents can link to a child with only a six-digit PIN and switch into the child's account without the child being notified (Figures 3.1b, 3.1d). Under Issue 3, the coin-expiry prompt steers them towards Premium (Figure 3.3a). Under Issue 4, contradictory store labels prevent them from making an informed choice about their child's data (Figures 3.4a, 3.4b; Arkalakis et al., 2024).
 
-**Teachers who use Pandai (Issues 1 and 2).** Teachers have dashboards for monitoring students and setting work, and the student's "Share My Progress" notice says they can view progress (Figure 3.1d). We did not test teacher accounts.
+**Teachers who use Pandai (Issues 1 and 2):** Teachers have dashboards for monitoring students and setting work, and the student's "Share My Progress" notice says they can view progress (Figure 3.1d). However, we did not test teacher accounts.
 
-**Pandai Education Sdn Bhd and its developers (Issues 1–4).** The company benefits from easy sign-up and engagement-driven retention. Developers build the countdowns, locked chapters and AI features, yet decisions such as tying coin retention to subscriptions rest with management. This places developers under the Code's duties to protect privacy and avoid deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
+**Pandai Education Sdn Bhd and its developers (Issues 1–4):** The company benefits commercially from easy sign-up under Issue 1 and from engagement-driven retention under Issue 3. Its developers build the countdowns, locked chapters and Ask Pbot features behind Issues 2 and 3, yet decisions such as tying coin retention to subscriptions rest with management. This still places developers under the Code's duties to protect privacy and avoid deception (ACM/IEEE-CS, 1999, Clauses 1.03, 1.06).
 
 **Business partners (Issues 2–4).** The Ministry of Education has worked with Pandai to bring its AI tools into schools (500 Global, 2025). Reward partners reach young users through gaming vouchers (Figure 3.3f). The privacy policy permits sharing data with unnamed third parties for "personalisation" and "behavioural analysis" (Pandai Education Sdn Bhd, 2020).
 
@@ -48,9 +48,9 @@ Indirect stakeholders never use Pandai but are affected by its design.
 
 **Schools and non-using teachers (Issues 2 and 4).** As Pandai enters classrooms through the Ministry (500 Global, 2025), schools may be expected to recommend it. Yet Ask Pbot could not explain how chats are stored (Figure 3.2d), and the policy, unchanged since 2020, never mentions AI (Figure 3.1c). Schools may thus recommend a tool whose data handling they cannot explain.
 
-**Google and Apple (Issue 4).** The app stores publish the labels parents rely on, and for Pandai they contradict each other (Figures 3.4a, 3.4b), although each store's definitions explain part of the difference (Apple, n.d.; Google, n.d.).
+**Google and Apple (Issue 4).** The app stores display the privacy labels Pandai completes, which parents rely on. Pandai's two labels contradict each other (Figures 3.4a, 3.4b), partly because each store defines "sharing" and "tracking" differently (Apple, n.d.; Google, n.d.).
 
-**Malaysian regulators (Issue 1).** Pandai's policy says it protects privacy in accordance with Malaysia's Personal Data Protection Act 2010 (Pandai Education Sdn Bhd, 2020), so regulators have a stake in whether this holds for children's data. We did not assess compliance.
+**Malaysian regulators (Issue 1).** Pandai's privacy policy claims to follow Malaysia's Personal Data Protection Act 2010 (Pandai Education Sdn Bhd, 2020), so regulators have a stake in whether that protection holds for children's data.
 
 ## 3. SE Code Analysis
 
@@ -129,7 +129,7 @@ Fifth, both account types can be deleted in the app, after which sign-in fails a
 
 **Reasoning:** Clause 1.03 requires engineers to approve software only if it does not diminish privacy. Deeming consent from a child's registration means data from known minors is collected without adult involvement, matching the pattern Reyes et al. (2018) found across child-directed apps. Pandai therefore breaks Clause 1.03. Clause 3.12 requires software that respects the privacy of those it affects. Any adult holding the PIN can link to a child and read their Ask Pbot history, while the child is not told and cannot see or remove them. This contradicts the policy's promise to put users "in control" (Pandai Education Sdn Bhd, 2020), so Pandai breaks Clause 3.12. Clause 1.06 requires honesty about software. Pandai partly meets it: deletion works as promised, but neither the confirmation nor the policy explains what is removed.
 
-**Counterpoint:** Pandai could argue that it minimises data at sign-up, that parental oversight protects children, and that its policy cites Malaysia's Personal Data Protection Act 2010. Oversight by a genuine parent is legitimate, but the system cannot tell a parent from any adult with the PIN. Even if lawful, children understand commercial uses of their data poorly and cannot reliably consent for themselves (Livingstone et al., 2019), so legal compliance does not remove the engineer's ethical responsibility.
+**Counterpoint:** Pandai could argue that sign-up asks only for a name, username and password, that linked parents can monitor their child's activity, and that its policy claims compliance with Malaysia's Personal Data Protection Act 2010. Oversight by a genuine parent is legitimate, but the system cannot tell a parent from any adult with the PIN. Even if lawful, children understand commercial uses of their data poorly and cannot reliably consent for themselves (Livingstone et al., 2019), so legal compliance does not remove the engineer's ethical responsibility.
 
 ### 3.2 Issue 2: Ask Pbot Transparency
 
@@ -216,7 +216,7 @@ Third, free users get only four quizzes per topic, while Premium (RM96 a month; 
 
 *Figure 3.3d. Premium prompt for quizzes.*
 
-Fourth, parents can hide each eVoucher, but coins earned on Premium never expire, so only paying stops expiry (Figure 3.3e). We found no way to remove a child from the leaderboard and no break reminder in about 30 minutes of use.
+Fourth, parents can hide each eVoucher, but coins earned on Premium never expire, so only paying stops expiry (Figure 3.3e). We also found no way to remove a child from the leaderboard and no break reminder in about 30 minutes of use.
 
 <p align="left">
   <img src="evidence/3-3e-evoucher-settings.png" alt="eVoucher settings" width="200">
@@ -256,11 +256,9 @@ Clause 1.02 requires engineers to balance employers' and users' interests with t
 
 ### 3.4 Issue 4: Transparency Gap
 
-**Claim:** Pandai's App Store label says a child's name, email, physical address and identifiers may be used to track them across other companies' apps, yet its Google Play label reports no data sharing and its policy never mentions tracking. Pandai therefore partly meets Clauses 1.06 and 6.07 of the 
-SE Code (ACM/IEEE-CS, 1999).
+**Claim:** Pandai's App Store label says a child's name, email, physical address and identifiers may be used to track them across other companies' apps, yet its Google Play label reports no data sharing and its policy never mentions tracking. Pandai therefore partly meets Clauses 1.06 and 6.07 of the  SE Code (ACM/IEEE-CS, 1999).
 
-**Evidence:** Table 1 compares what each source tells parents (Figures 3.4a, 3.4b; 
-Pandai Education Sdn Bhd, 2020).
+**Evidence:** Table 1 compares what each source tells parents (Figures 3.4a, 3.4b; Pandai Education Sdn Bhd, 2020).
 
 *Table 1. Pandai's data disclosures across its three public sources.*
 
@@ -343,8 +341,7 @@ Each recommendation addresses one issue from Section 3, cites the SE Code clause
 
 ### 6.1 Verify Guardian Consent and Control Account Access (Issue 1; Clauses 1.03, 3.12)
 
-**Recommendation:** Pandai should add a guardian confirmation step at sign-up, 
-before any home address is requested. Linking a new adult should need an existing guardian's approval, and the student profile should show who is linked (Figures 3.1d, 3.1f).
+**Recommendation:** Pandai should add a guardian confirmation step at sign-up, before any home address is requested. Linking a new adult should need an existing guardian's approval, and the student profile should show who is linked (Figures 3.1d, 3.1f).
 
 **Kantian:** Consent no guardian gave cannot justify collecting a child's data, and "deemed consent" cannot be universalised without making consent meaningless.
 
@@ -353,8 +350,7 @@ preventing unknown adults from accessing a child's account.
 
 ### 6.2 Disclose Who Can Read Ask Pbot Chats (Issue 2; Clauses 1.03, 1.04, 1.06)
 
-**Recommendation:** Pbot should tell children at the start of a chat that linked 
-adults can read their conversations, and its answers about storage should match 
+**Recommendation:** Pbot should tell children at the start of a chat that linked adults can read their conversations, and its answers about storage should match 
 what the system does (Figures 3.1g, 3.2d). The policy should cover AI and chat data.
 
 **Kantian:** Children cannot choose freely what to ask if they are misled about 
@@ -365,40 +361,29 @@ parents decide what to share.
 
 ### 6.3 Remove Pressure from Rewards (Issue 3; Clauses 1.02, 1.03)
 
-**Recommendation:** Pandai should stop making a paid plan the only way to keep 
-coins (Figures 3.3a, 3.3e), add a break reminder and an adjustable daily limit, and let parents approve voucher redemption. The leaderboard 
-should be opt-in, with names and photos hidden by default (Figures 3.3g, 3.3h).
+**Recommendation:** Pandai should stop making a paid plan the only way to keep coins (Figures 3.3a, 3.3e), add a break reminder and an adjustable daily limit, and let parents approve voucher redemption. The leaderboard should be opt-in, with names and photos hidden by default (Figures 3.3g, 3.3h).
 
-**Kantian:** As Section 4.3 argued, loss framing uses children's attention as a 
-means to revenue. These changes let children study for their own reasons.
+**Kantian:** As Section 4.3 argued, loss framing uses children's attention as a means to revenue. These changes let children study for their own reasons.
 
-**Utilitarian:** Task-based rewards keep the main benefit, regular practice, 
-while removing features whose main effect is pressure, even if daily use falls.
+**Utilitarian:** Task-based rewards keep the main benefit, regular practice, while removing features whose main effect is pressure, even if daily use falls.
 
 ### 6.4 Align Data Disclosures (Issue 4; Clauses 1.06, 6.07)
 
-**Recommendation:** Pandai should make its two store labels and privacy policy 
-consistent (Table 1), name the third parties that receive data, explain what 
+**Recommendation:** Pandai should make its two store labels and privacy policy consistent (Table 1), name the third parties that receive data, explain what 
 "behavioural analysis" involves, and review all three each year.
 
-**Kantian:** Honesty is owed to the parent making the decision, so meeting each 
-store's rules separately is not enough.
+**Kantian:** Honesty is owed to the parent making the decision, so meeting each store's rules separately is not enough.
 
-**Utilitarian:** Parents can only weigh the risks with an accurate picture, and 
-one clear disclosure helps over one million users (BFM 89.9, 2025) at little cost.
+**Utilitarian:** Parents can only weigh the risks with an accurate picture, and one clear disclosure helps over one million users (BFM 89.9, 2025) at little cost.
 
 ### 6.5 Review Ethics Before Release (All Issues; Clauses 1.02, 2.07)
 
-**Recommendation:** Pandai should assess the impact on children before releasing 
-engagement or AI features, using the ICO's (2020) Children's Code as a benchmark, 
-and give developers a clear way to raise concerns. Its work with the Ministry of 
-Education should expand only after Recommendations 6.1, 6.2 and 6.4 are in place.
+**Recommendation:** Pandai should assess the impact on children before releasing engagement or AI features, using the ICO's (2020) Children's Code as a benchmark, 
+and give developers a clear way to raise concerns. Its work with the Ministry of Education should expand only after Recommendations 6.1, 6.2 and 6.4 are in place.
 
-**Kantian:** Developers cannot pass responsibility for harm to management, so 
-they need a way to act on their duties.
+**Kantian:** Developers cannot pass responsibility for harm to management, so they need a way to act on their duties.
 
-**Utilitarian:** Reviewing a feature before release costs less than fixing harm 
-after it reaches over one million users.
+**Utilitarian:** Reviewing a feature before release costs less than fixing harm after it reaches over one million users.
 
 ## References
 
