@@ -111,6 +111,8 @@ explain how chats are stored [Fig: pbot], and the privacy policy, unchanged
 since 2020, never mentions AI (Figure 3.1c). Schools may therefore be 
 encouraging a tool whose handling of pupils' data they cannot explain to parents.
 
+## 3. SE Code Analysis
+
 ### 3.1 Issue 1: Children's Data and Consent
 
 **Claim:** In how it obtains consent for children's data and controls access to 
@@ -407,10 +409,10 @@ Yet its Google Play label reports no data sharing, and its privacy policy never
 mentions tracking. Pandai therefore partly meets Clauses 1.06 and 6.07 of the 
 SE Code (ACM/IEEE-CS, 1999).
 
-**Evidence:** Table 2 compares what each source tells parents (Figures 3.4a, 3.4b; 
+**Evidence:** Table 1 compares what each source tells parents (Figures 3.4a, 3.4b; 
 Pandai Education Sdn Bhd, 2020).
 
-*Table 2. Pandai's data disclosures across its three public sources.*
+*Table 1. Pandai's data disclosures across its three public sources.*
 
 | Practice | Google Play label | App Store label | Privacy policy |
 |---|---|---|---|
