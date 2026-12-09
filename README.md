@@ -4,8 +4,8 @@
 
 COMP3041 Professional Ethics · Group Coursework Part 1 & Part 2
 
-| Member | Student ID | GitHub Username
-|---|---|
+| Member | Student ID | GitHub Username |
+|---|---|---|
 | Ong Wei Xuan | 20617520 | Vicki03 |
 | Adrian Lee Joon Yin | 20611251 | rianlijy |
 | Yumna Akif Ali | 20698295 | yumnakif |
