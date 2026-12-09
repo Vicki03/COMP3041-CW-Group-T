@@ -665,3 +665,57 @@ they need a way to act on their duties.
 
 **Utilitarian:** Reviewing a feature before release costs less than fixing harm 
 after it reaches over one million users.
+
+## References
+
+500 Global. (2025, July 28). *Pandai and the Ministry of Education bring AI-powered learning to teachers and students across Malaysia; SMK Demak Baru first school in Borneo* (Markup #1189). https://500.co/content/pandai-and-the-ministry-of-education-bring-ai-powered-learning-to-teachers-and-students-across-malaysia-smk-demak-baru-first-school-in-borneo-markup-1189
+
+ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (Version 5.2). Association for Computing Machinery. https://ethics.acm.org/code-of-ethics/software-engineering-code/
+
+Almo, A., Rocha, M., Brennan, A., & Dondio, P. (2024). Exploring the impact of player traits on the leaderboard experience in a digital maths game. *International Journal of Serious Games, 11*(4), 173–192. https://doi.org/10.17083/ijsg.v11i4.794
+
+Apple. (n.d.). *App privacy details on the App Store*. Retrieved December 9, 2026, from https://developer.apple.com/app-store/app-privacy-details/
+
+Arkalakis, I., Diamantaris, M., Moustakas, S., Ioannidis, S., Polakis, J., & Ilia, P. (2024). Abandon all hope ye who enter here: A dynamic, longitudinal investigation of Android's data safety section. In *Proceedings of the 33rd USENIX Security Symposium*. USENIX Association. https://www.usenix.org/conference/usenixsecurity24/presentation/arkalakis
+
+BFM 89.9. (2025, March 19). *Pandai: From Y Combinator to RM16M funding & 1M+ users* [Audio podcast episode]. https://www.bfm.my/content/podcast/pandai-from-y-combinator-to-rm16m-funding-and-1m-users
+
+Google. (n.d.). *Provide information for Google Play's Data safety section*. Play Console Help. Retrieved December 9, 2026, from https://support.google.com/googleplay/android-developer/answer/10787469
+
+Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). The dark (patterns) side of UX design. In *Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems* (Paper 534, pp. 1–14). Association for Computing Machinery. https://doi.org/10.1145/3173574.3174108
+
+Holmes, W., Porayska-Pomsta, K., Holstein, K., Sutherland, E., Baker, T., Buckingham Shum, S., Santos, O. C., Rodrigo, M. T., Cukurova, M., Bittencourt, I. I., & Koedinger, K. R. (2022). Ethics of AI in education: Towards a community-wide framework. *International Journal of Artificial Intelligence in Education, 32*(3), 504–526. https://doi.org/10.1007/s40593-021-00239-1
+
+Information Commissioner's Office. (2020). *Age appropriate design: A code of practice for online services*. https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/age-appropriate-design-a-code-of-practice-for-online-services/
+
+Kant, I. (2012). *Groundwork of the metaphysics of morals* (M. Gregor & J. Timmermann, Eds. & Trans.; Rev. ed.). Cambridge University Press. (Original work published 1785)
+
+Khandelwal, R., Nayak, A., Chung, P., & Fawaz, K. (2024). Unpacking privacy labels: A measurement and developer perspective on Google's data safety section. In *Proceedings of the 33rd USENIX Security Symposium*. USENIX Association. https://www.usenix.org/conference/usenixsecurity24/presentation/khandelwal
+
+Khatun, M. E., Noureddine, L., [ADD REMAINING AUTHORS]. (2026). Disclosure divergence: Measuring privacy policy and data safety misalignment at scale. *Proceedings on Privacy Enhancing Technologies, 2026*(4), 213–231. https://doi.org/10.56553/popets-2026-0117
+
+Kim, T. W., & Werbach, K. (2016). More than just a game: Ethical issues in gamification. *Ethics and Information Technology, 18*(2), 157–173. https://doi.org/10.1007/s10676-016-9401-5
+
+Livingstone, S., Stoilova, M., & Nandagiri, R. (2019). *Children's data and privacy online: Growing up in a digital age. An evidence review*. London School of Economics and Political Science.
+
+Mill, J. S. (1863). *Utilitarianism*. Parker, Son, and Bourn.
+
+MIT Solve. (2024). *PandaiAI*. Retrieved November 20, 2026, from https://solve.mit.edu/solutions/89426
+
+Nuijten, R. C. Y., Van Gorp, P., Borghouts, T., Le Blanc, P., Van den Berg, P., Kemperman, A., Hadian, E., & Simons, M. (2021). Preadolescent students' engagement with an mHealth intervention fostering social comparison for health behavior change: Crossover experimental study. *Journal of Medical Internet Research, 23*(7), Article e21202. https://doi.org/10.2196/21202
+
+Pandai Education Sdn Bhd. (n.d.-a). *Malaysia's best digital learning app for students – Pandai App*. Pandai Blog. Retrieved November 20, 2026, from https://blog.pandai.org/malaysia-best-digital-learning-app-for-students-pandai-app/
+
+Pandai Education Sdn Bhd. (n.d.-b). *Pandai Premium*. Retrieved November 20, 2026, from https://pandai.org/en/premium-users
+
+Pandai Education Sdn Bhd. (2020). *Privacy policy*. Retrieved November 20, 2026, from https://pandai.org/en/privacy-policy
+
+Pandai Support. (n.d.). *How much does Pandai Premium subscription cost?* Retrieved December 9, 2026, from https://support.pandai.org/article/how-much-does-pandai-premium-subscription-cost
+
+Pathak, S. (2022, January 5). *Malaysian EdTech Pandai raises $2M in pre-seed led by Y Combinator, GFC, 500 Global*. EdTechReview. https://edtechreview.in/?p=44338
+
+Radesky, J., Hiniker, A., McLaren, C., Akgun, E., Schaller, A., Weeks, H. M., Campbell, S., & Gearhardt, A. N. (2022). Prevalence and characteristics of manipulative design in mobile applications used by children. *JAMA Network Open, 5*(6), Article e2217641. https://doi.org/10.1001/jamanetworkopen.2022.17641
+
+Reyes, I., Wijesekera, P., Reardon, J., Elazari Bar On, A., Razaghpanah, A., Vallina-Rodriguez, N., & Egelman, S. (2018). "Won't somebody think of the children?" Examining COPPA compliance at scale. *Proceedings on Privacy Enhancing Technologies, 2018*(3), 63–83. https://doi.org/10.1515/popets-2018-0021
+
+UNICEF. (2021). *Policy guidance on AI for children* (Version 2.0). UNICEF Office of Global Insight and Policy. https://www.unicef.org/innocenti/reports/policy-guidance-ai-children
